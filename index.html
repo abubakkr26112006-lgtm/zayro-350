@@ -1323,33 +1323,26 @@
         card.className = `bg-zinc-900 border ${i === selectedPreviewIndex ? 'border-red-500/80' : 'border-zinc-800'} rounded-xl p-2.5 sm:p-3 flex flex-col justify-between gap-2.5`;
       });
 
-      if (items.length === 1 && !hasInitiatedCheckout) {
-        items[0].productId = p.id;
-        renderItems();
-      }
-
       trackServerAndPixelEvent('ViewContent', { content_name: p.name, value: Number(p.price), currency: 'BDT' });
     }
 
     function orderSelectedPreviewProduct() {
       const products = getProducts();
       const p = products[selectedPreviewIndex] || products[0];
-      if (items.length === 1) {
-        items[0].productId = p.id;
-      } else {
-        items.push({ id: `item-${Date.now()}`, productId: p.id, size: 'L' });
-      }
+      items.push({ id: `item-${Date.now()}-${Math.random().toString(36).slice(2, 5)}`, productId: p.id, size: 'L' });
       renderItems();
+      trackServerAndPixelEvent('AddToCart', {
+        content_name: p.name,
+        num_items: items.length,
+        value: calculatePricing().subtotal,
+        currency: 'BDT',
+      });
       scrollToCheckout();
     }
 
     function addProductToCart(productId, goCheckout) {
       const p = getProductById(productId);
-      if (goCheckout && items.length === 1 && items[0].productId === getProducts()[0].id && !hasInitiatedCheckout) {
-        items[0].productId = p.id;
-      } else {
-        items.push({ id: `item-${Date.now()}-${Math.random().toString(36).slice(2, 5)}`, productId: p.id, size: 'L' });
-      }
+      items.push({ id: `item-${Date.now()}-${Math.random().toString(36).slice(2, 5)}`, productId: p.id, size: 'L' });
       renderItems();
       trackServerAndPixelEvent('AddToCart', {
         content_name: p.name,
@@ -1373,42 +1366,51 @@
         return exists ? it : { ...it, productId: products[0].id };
       });
 
-      container.innerHTML = items.map((item, idx) => {
-        const prod = getProductById(item.productId);
-        return `
-        <div class="bg-zinc-950 border border-zinc-800 rounded-xl p-3 sm:p-4 flex items-center gap-3 min-w-0">
-          <div class="w-16 h-16 sm:w-20 sm:h-20 rounded-xl bg-zinc-900 border border-zinc-800 overflow-hidden flex items-center justify-center shrink-0">
-            ${getProductVisualHTML(prod, 'w-full h-full object-cover')}
+      if (items.length === 0) {
+        container.innerHTML = `
+          <div class="bg-zinc-950 border border-zinc-800 rounded-xl p-5 text-center space-y-2">
+            <p class="text-sm font-bold text-zinc-300 bangla-bold">আপনার কার্ট বর্তমানে খালি।</p>
+            <p class="text-xs text-zinc-400 font-bold bangla-bold">নিচের "+ Add another product" অথবা প্রোডাক্ট কার্ড থেকে কার্টে যোগ করুন।</p>
           </div>
+        `;
+      } else {
+        container.innerHTML = items.map((item, idx) => {
+          const prod = getProductById(item.productId);
+          return `
+          <div class="bg-zinc-950 border border-zinc-800 rounded-xl p-3 sm:p-4 flex items-center gap-3 min-w-0">
+            <div class="w-16 h-16 sm:w-20 sm:h-20 rounded-xl bg-zinc-900 border border-zinc-800 overflow-hidden flex items-center justify-center shrink-0">
+              ${getProductVisualHTML(prod, 'w-full h-full object-cover')}
+            </div>
 
-          <div class="flex-1 min-w-0 space-y-2">
-            <div class="flex items-center justify-between gap-2">
-              <span class="text-[11px] sm:text-xs font-bold uppercase tracking-wider text-red-400 bg-red-500/10 border border-red-500/20 px-2 py-0.5 rounded-md truncate">
-                Item ${idx + 1} — ৳${Number(prod.price)}
-              </span>
-              ${items.length > 1 ? `
+            <div class="flex-1 min-w-0 space-y-2">
+              <div class="flex items-center justify-between gap-2">
+                <span class="text-[11px] sm:text-xs font-bold uppercase tracking-wider text-red-400 bg-red-500/10 border border-red-500/20 px-2 py-0.5 rounded-md truncate">
+                  Item ${idx + 1} — ৳${Number(prod.price)}
+                </span>
                 <button type="button" onclick="removeItem('${escapeHtml(item.id)}')" class="text-zinc-400 hover:text-red-500 flex items-center gap-1 text-xs font-bold cursor-pointer shrink-0">
                   ${SVG_TRASH} Remove
-                </button>` : ''}
-            </div>
-
-            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
-              <div class="min-w-0">
-                <label class="block text-[11px] font-bold text-zinc-400 mb-1">Product</label>
-                <select onchange="updateItem('${escapeHtml(item.id)}', 'productId', this.value)" class="w-full bg-zinc-900 border border-zinc-700 rounded-lg px-2 py-2 text-xs sm:text-sm font-bold text-white focus:outline-none focus:border-red-500">
-                  ${products.map(p => `<option value="${escapeHtml(p.id)}" ${item.productId === p.id ? 'selected' : ''}>${escapeHtml(p.name)} (৳${Number(p.price)})</option>`).join('')}
-                </select>
+                </button>
               </div>
-              <div class="min-w-0">
-                <label class="block text-[11px] font-bold text-zinc-400 mb-1">Size</label>
-                <select onchange="updateItem('${escapeHtml(item.id)}', 'size', this.value)" class="w-full bg-zinc-900 border border-zinc-700 rounded-lg px-2 py-2 text-xs sm:text-sm font-bold text-white focus:outline-none focus:border-red-500">
-                  ${SIZES.map(s => `<option value="${s.size}" ${item.size === s.size ? 'selected' : ''}>${s.size} (${s.chest})</option>`).join('')}
-                </select>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                <div class="min-w-0">
+                  <label class="block text-[11px] font-bold text-zinc-400 mb-1">Product</label>
+                  <select onchange="updateItem('${escapeHtml(item.id)}', 'productId', this.value)" class="w-full bg-zinc-900 border border-zinc-700 rounded-lg px-2 py-2 text-xs sm:text-sm font-bold text-white focus:outline-none focus:border-red-500">
+                    ${products.map(p => `<option value="${escapeHtml(p.id)}" ${item.productId === p.id ? 'selected' : ''}>${escapeHtml(p.name)} (৳${Number(p.price)})</option>`).join('')}
+                  </select>
+                </div>
+                <div class="min-w-0">
+                  <label class="block text-[11px] font-bold text-zinc-400 mb-1">Size</label>
+                  <select onchange="updateItem('${escapeHtml(item.id)}', 'size', this.value)" class="w-full bg-zinc-900 border border-zinc-700 rounded-lg px-2 py-2 text-xs sm:text-sm font-bold text-white focus:outline-none focus:border-red-500">
+                    ${SIZES.map(s => `<option value="${s.size}" ${item.size === s.size ? 'selected' : ''}>${s.size} (${s.chest})</option>`).join('')}
+                  </select>
+                </div>
               </div>
             </div>
           </div>
-        </div>
-      `}).join('');
+        `;
+        }).join('');
+      }
 
       document.getElementById('item-count-badge').textContent = `${items.length} ${items.length === 1 ? 'Item' : 'Items'} Selected`;
       document.getElementById('header-cart-count').textContent = items.length;
@@ -1418,7 +1420,7 @@
     function addItem() {
       const products = getProducts();
       const nextProd = products[items.length % products.length] || products[selectedPreviewIndex] || products[0];
-      items.push({ id: `item-${Date.now()}`, productId: nextProd.id, size: 'L' });
+      items.push({ id: `item-${Date.now()}-${Math.random().toString(36).slice(2, 5)}`, productId: nextProd.id, size: 'L' });
       renderItems();
       trackServerAndPixelEvent('AddToCart', {
         content_name: nextProd.name,
@@ -1429,7 +1431,6 @@
     }
 
     function removeItem(id) {
-      if (items.length <= 1) return;
       items = items.filter(i => i.id !== id);
       renderItems();
     }
@@ -1504,7 +1505,7 @@
 
     function scrollToCheckout() {
       document.getElementById('checkout-section').scrollIntoView({ behavior: 'smooth' });
-      if (!hasInitiatedCheckout) {
+      if (!hasInitiatedCheckout && items.length > 0) {
         hasInitiatedCheckout = true;
         const { grandTotal } = calculatePricing();
         trackServerAndPixelEvent('InitiateCheckout', {
@@ -1559,6 +1560,12 @@
       e.preventDefault();
       const errBox = document.getElementById('form-error');
       errBox.classList.add('hidden');
+
+      if (items.length === 0) {
+        errBox.textContent = 'দয়া করে কার্টে অন্তত ১টি প্রোডাক্ট যোগ করুন।';
+        errBox.classList.remove('hidden');
+        return;
+      }
 
       const name = document.getElementById('cust-name').value.trim();
       const phone = document.getElementById('cust-phone').value.trim();
