@@ -188,7 +188,7 @@
           <div class="tagline">Wear Your Identity</div>
         </div>
         <button type="button" onclick="scrollToCheckout()" class="cart-btn">
-          🛒 Cart (<span id="header-cart-count">1</span>)
+          🛒 Cart (<span id="header-cart-count">0</span>)
         </button>
       </div>
     </header>
@@ -305,7 +305,7 @@
             <div>
               <div class="step-title">
                 <span>১. আপনার কার্ট (প্রোডাক্ট ও সাইজ)</span>
-                <span id="item-count-badge" style="color:#a1a1aa;font-size:12px">1 Item Selected</span>
+                <span id="item-count-badge" style="color:#a1a1aa;font-size:12px">0 Items Selected</span>
               </div>
               <div id="items-container"></div>
               <button type="button" onclick="addItem()" class="add-more-btn">
@@ -386,16 +386,16 @@
 
             <!-- Summary -->
             <div class="summary-box">
-              <div class="sum-row"><span id="summary-subtotal-label">Subtotal (1 Item)</span><span id="summary-subtotal" style="color:#fff">৳999</span></div>
+              <div class="sum-row"><span id="summary-subtotal-label">Subtotal (0 Items)</span><span id="summary-subtotal" style="color:#fff">৳0</span></div>
               <div class="sum-row"><span>Delivery Charge</span><span id="summary-delivery" style="color:#34d399">FREE (৳0)</span></div>
               <div class="free-banner">🎉 সারা বাংলাদেশে ডেলিভারি চার্জ একদম ফ্রি!</div>
-              <div class="sum-total"><span>Grand Total</span><span id="summary-total">৳999</span></div>
+              <div class="sum-total"><span>Grand Total</span><span id="summary-total">৳0</span></div>
             </div>
 
             <div id="form-error" class="err-box hidden"></div>
 
             <button type="submit" id="submit-order-btn" class="btn-primary">
-              🛡️ <span id="submit-btn-text">অর্ডার কনফার্ম করুন (Cash on Delivery) — ৳999</span>
+              🛡️ <span id="submit-btn-text">অর্ডার কনফার্ম করুন (Cash on Delivery) — ৳0</span>
             </button>
             <p style="text-align:center;font-size:12px;color:#a1a1aa;font-weight:700">
               ১০০% ওপেন-বক্স ডেলিভারি • প্রোডাক্ট হাতে পেয়ে চেক করে টাকা পরিশোধ করবেন
@@ -499,7 +499,7 @@
     const SIZES = [{size:'M',chest:'39"'},{size:'L',chest:'41"'},{size:'XL',chest:'43"'},{size:'XXL',chest:'45"'}];
 
     let selectedPreviewIndex = 0;
-    let items = [{ id: 'item-1', productId: 'prod-1', size: 'L' }];
+    let items = []; // Cart starts 100% empty — nothing pre-added!
     let deliveryArea = 'dhaka';
     let paymentMethod = 'COD';
     let hasInitiatedCheckout = false;
@@ -577,25 +577,35 @@
 
     function orderSelectedPreviewProduct() {
       const p = PRODUCTS[selectedPreviewIndex];
-      items.push({ id: 'it-' + Date.now(), productId: p.id, size: 'L' });
-      renderItems();
-      trackEvent('AddToCart', { content_name: p.name, value: p.price });
+      if (!items.some(it => it.productId === p.id)) {
+        items.push({ id: 'it-' + Date.now(), productId: p.id, size: 'L' });
+        renderItems();
+        trackEvent('AddToCart', { content_name: p.name, value: p.price });
+      }
       scrollToCheckout();
     }
 
     function addProductToCart(productId, goCheckout) {
       const p = getProductById(productId);
-      items.push({ id: 'it-' + Date.now(), productId: p.id, size: 'L' });
-      renderItems();
-      trackEvent('AddToCart', { content_name: p.name, value: p.price });
-      if (goCheckout) scrollToCheckout();
-      else showToast(`${p.name} কার্টে যোগ হয়েছে!`);
+      if (goCheckout) {
+        if (!items.some(it => it.productId === p.id)) {
+          items.push({ id: 'it-' + Date.now(), productId: p.id, size: 'L' });
+          renderItems();
+          trackEvent('AddToCart', { content_name: p.name, value: p.price });
+        }
+        scrollToCheckout();
+      } else {
+        items.push({ id: 'it-' + Date.now(), productId: p.id, size: 'L' });
+        renderItems();
+        trackEvent('AddToCart', { content_name: p.name, value: p.price });
+        showToast(`${p.name} কার্টে যোগ হয়েছে!`);
+      }
     }
 
     function renderItems() {
       const box = document.getElementById('items-container');
       if (!items.length) {
-        box.innerHTML = `<div style="text-align:center;padding:14px;color:#a1a1aa;font-size:12px">কার্ট খালি। নিচের বাটন থেকে প্রোডাক্ট যোগ করুন।</div>`;
+        box.innerHTML = `<div style="text-align:center;padding:16px;background:#09090b;border:1px solid #27272a;border-radius:10px;color:#a1a1aa;font-size:12px;margin-bottom:10px">আপনার কার্ট বর্তমানে খালি। উপরের যেকোনো হুডি সিলেক্ট করে <b>"অর্ডার করুন"</b> অথবা নিচের বাটনে ক্লিক করুন।</div>`;
       } else {
         box.innerHTML = items.map((it, idx) => {
           const p = getProductById(it.productId);
