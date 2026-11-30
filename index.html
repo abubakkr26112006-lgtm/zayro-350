@@ -6,8 +6,9 @@
   <title>ZAYRO — Premium 350+ GSM Winter Hoodie (৳999 + Free Delivery)</title>
 
   <link rel="preconnect" href="https://wsrv.nl" crossorigin />
+  <link rel="preconnect" href="https://i.postimg.cc" crossorigin />
   <link rel="dns-prefetch" href="https://connect.facebook.net" />
-  <link rel="preload" as="image" href="https://wsrv.nl/?url=https://i.postimg.cc/MHV3p3BZ/Tri-Color-Adidas-Hoodie-Display-(1).png&w=480&output=webp&q=75" fetchpriority="high" />
+  <link rel="preload" as="image" href="https://wsrv.nl/?url=https%3A%2F%2Fi.postimg.cc%2FMHV3p3BZ%2FTri-Color-Adidas-Hoodie-Display-(1).png&w=480&output=webp&q=75" fetchpriority="high" />
 
   <!-- Non-blocking Bangla Font -->
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@600;700&display=swap" media="print" onload="this.media='all'" />
@@ -216,13 +217,13 @@
           <div class="preview-box">
             <img
               id="hero-preview-img"
-              src="https://wsrv.nl/?url=https://i.postimg.cc/MHV3p3BZ/Tri-Color-Adidas-Hoodie-Display-(1).png&w=480&output=webp&q=75"
+              src="https://wsrv.nl/?url=https%3A%2F%2Fi.postimg.cc%2FMHV3p3BZ%2FTri-Color-Adidas-Hoodie-Display-(1).png&w=480&output=webp&q=75"
               alt="ZAYRO Hoodie"
               width="480"
               height="480"
               fetchpriority="high"
               decoding="async"
-              onerror="handleImgError(this, getProducts()[selectedPreviewIndex]?.id)"
+              onerror="handleImgError(this, PRODUCTS[selectedPreviewIndex]?.id)"
             />
             <span id="hero-preview-tag" class="preview-tag">350+ GSM • Olive/Black Colorblock Hoodie</span>
           </div>
@@ -242,7 +243,7 @@
       <div class="wrap">
         <div class="sec-head">
           <div>
-            <h2 class="sec-title">আমাদের <span id="catalog-count-label">৫টি</span> প্রিমিয়াম কালেকশন</h2>
+            <h2 class="sec-title">আমাদের <span>৫টি</span> প্রিমিয়াম কালেকশন</h2>
             <p class="sec-sub">যেকোনো প্রোডাক্ট এক ক্লিকেই কার্টে যোগ করুন অথবা সরাসরি অর্ডার করুন</p>
           </div>
           <span class="badge-green">সারা বাংলাদেশে ফ্রি ডেলিভারি 🚚</span>
@@ -472,23 +473,20 @@
       adminPin: '2611'
     };
 
+    const fastImg = (url, w) => `https://wsrv.nl/?url=${encodeURIComponent(url)}&w=${w}&output=webp&q=75`;
+
     const PRODUCTS = [
       { id:'prod-1', name:'Olive/Black Colorblock Hoodie', price:999, oldPrice:1450, primary:'#556028', accent:'#f4f4f5', secondary:'#141417', badge:'Best Seller',
-        img:'https://wsrv.nl/?url=https://i.postimg.cc/MHV3p3BZ/Tri-Color-Adidas-Hoodie-Display-(1).png&w=480&output=webp&q=75',
-        thumb:'https://wsrv.nl/?url=https://i.postimg.cc/MHV3p3BZ/Tri-Color-Adidas-Hoodie-Display-(1).png&w=300&output=webp&q=70' },
+        raw:'https://i.postimg.cc/MHV3p3BZ/Tri-Color-Adidas-Hoodie-Display-(1).png' },
       { id:'prod-2', name:'Red/Black Colorblock Hoodie', price:999, oldPrice:1450, primary:'#c8102e', accent:'#f4f4f5', secondary:'#141417', badge:'Trending',
-        img:'https://wsrv.nl/?url=https://i.postimg.cc/CxFrwNL7/Adidas-Colour-Block-Hoodie-Studio-Display.png&w=480&output=webp&q=75',
-        thumb:'https://wsrv.nl/?url=https://i.postimg.cc/CxFrwNL7/Adidas-Colour-Block-Hoodie-Studio-Display.png&w=300&output=webp&q=70' },
+        raw:'https://i.postimg.cc/CxFrwNL7/Adidas-Colour-Block-Hoodie-Studio-Display.png' },
       { id:'prod-3', name:'Royal Blue Colorblock Hoodie', price:999, oldPrice:1450, primary:'#0033a0', accent:'#f4f4f5', secondary:'#141417', badge:'Hot Pick',
-        img:'https://wsrv.nl/?url=https://i.postimg.cc/HnD3R0hB/Blue-White-Black-Adidas-Hoodie-Display.png&w=480&output=webp&q=75',
-        thumb:'https://wsrv.nl/?url=https://i.postimg.cc/HnD3R0hB/Blue-White-Black-Adidas-Hoodie-Display.png&w=300&output=webp&q=70' },
-      { id:'prod-4', name:'Camel/Black Colorblock Hoodie', price:999, oldPrice:1450, primary:'#b88c52', accent:'#f4f4f5', secondary:'#141417', badge:'Classic',
-        img:'https://wsrv.nl/?url=https://i.postimg.cc/W4YHWkjP/Adidas-Colorblock-Hoodie-Display-(1).png&w=480&output=webp&q=75',
-        thumb:'https://wsrv.nl/?url=https://i.postimg.cc/W4YHWkjP/Adidas-Colorblock-Hoodie-Display-(1).png&w=300&output=webp&q=70' },
-      { id:'prod-5', name:'White/Grey Colorblock Hoodie', price:999, oldPrice:1450, primary:'#f4f4f5', accent:'#52525b', secondary:'#141417', badge:'Clean Look',
-        img:'https://wsrv.nl/?url=https://i.postimg.cc/RVw2Sh14/Adidas-Colorblock-Hoodie-Display.png&w=480&output=webp&q=75',
-        thumb:'https://wsrv.nl/?url=https://i.postimg.cc/RVw2Sh14/Adidas-Colorblock-Hoodie-Display.png&w=300&output=webp&q=70' }
-    ];
+        raw:'https://i.postimg.cc/HnD3R0hB/Blue-White-Black-Adidas-Hoodie-Display.png' },
+      { id:'prod-4', name:'White/Grey Colorblock Hoodie', price:999, oldPrice:1450, primary:'#f4f4f5', accent:'#52525b', secondary:'#141417', badge:'Clean Look',
+        raw:'https://i.postimg.cc/RVw2Sh14/Adidas-Colorblock-Hoodie-Display.png' },
+      { id:'prod-5', name:'Camel/Black Colorblock Hoodie', price:999, oldPrice:1450, primary:'#b88c52', accent:'#f4f4f5', secondary:'#141417', badge:'Classic',
+        raw:'https://i.postimg.cc/W4YHWkjP/Adidas-Colorblock-Hoodie-Display-(1).png' }
+    ].map(p => ({ ...p, img: fastImg(p.raw, 480), thumb: fastImg(p.raw, 280) }));
 
     const SIZES = [{size:'M',chest:'39"'},{size:'L',chest:'41"'},{size:'XL',chest:'43"'},{size:'XXL',chest:'45"'}];
 
@@ -499,13 +497,18 @@
     let hasInitiatedCheckout = false;
     let isSubmittingOrder = false;
 
-    const getProducts = () => PRODUCTS;
     const getProductById = id => PRODUCTS.find(p => p.id === id) || PRODUCTS[0];
     const esc = s => String(s ?? '').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
 
+    // Auto-fallback to original postimg URL if WebP proxy fails
     function handleImgError(el, id) {
-      el.onerror = null;
-      el.style.opacity = '0.3';
+      const p = getProductById(id);
+      if (el.src !== p.raw) {
+        el.src = p.raw;
+      } else {
+        el.onerror = null;
+        el.style.opacity = '0.3';
+      }
     }
 
     function trackEvent(name, data = {}) {
@@ -535,7 +538,7 @@
         <div class="p-card ${i===selectedPreviewIndex?'active':''}">
           <div>
             <div onclick="selectPreviewProduct(${i})" class="p-img">
-              <img src="${p.thumb}" loading="lazy" decoding="async" width="300" height="300" alt="${esc(p.name)}" onerror="handleImgError(this,'${p.id}')" />
+              <img src="${p.thumb}" loading="lazy" decoding="async" width="280" height="280" alt="${esc(p.name)}" onerror="handleImgError(this,'${p.id}')" />
               <span class="p-badge">${esc(p.badge)}</span>
             </div>
             <div onclick="selectPreviewProduct(${i})" class="p-name">${esc(p.name)}</div>
@@ -551,7 +554,9 @@
     function selectPreviewProduct(i) {
       selectedPreviewIndex = i;
       const p = PRODUCTS[i];
-      document.getElementById('hero-preview-img').src = p.img;
+      const heroImg = document.getElementById('hero-preview-img');
+      heroImg.onerror = () => handleImgError(heroImg, p.id);
+      heroImg.src = p.img;
       document.getElementById('hero-preview-tag').textContent = `350+ GSM • ${p.name}`;
       document.getElementById('hero-product-title').innerHTML = `${esc(p.name)} <span>- 350+ GSM!</span>`;
       document.getElementById('preview-color-name').textContent = p.name;
@@ -588,7 +593,7 @@
           const p = getProductById(it.productId);
           return `
             <div class="cart-item">
-              <div class="cart-thumb"><img src="${p.thumb}" loading="lazy" alt="${esc(p.name)}" /></div>
+              <div class="cart-thumb"><img src="${p.thumb}" loading="lazy" alt="${esc(p.name)}" onerror="handleImgError(this,'${p.id}')" /></div>
               <div class="cart-meta">
                 <div class="cart-meta-top">
                   <span class="item-tag">Item ${idx + 1} — ৳${p.price}</span>
