@@ -1,2152 +1,320 @@
 <!DOCTYPE html>
-<html lang="bn" class="overflow-x-hidden">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
-  <title>ZAYRO — Premium 350+ GSM Winter Hoodie Collection (৳999 + Free Delivery)</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ZAYRO — Wear Your Identity | 350 GSM Hoodie</title>
+  <meta name="description" content="ZAYRO 350 GSM Regular-Fit Colorblock Hoodie. Premium winter comfort with Cash on Delivery across Bangladesh." />
 
-  <!-- Preconnect for faster image & font loading -->
-  <link rel="preconnect" href="https://i.postimg.cc" crossorigin />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@500;600;700&family=Inter:wght@500;600;700;800;900&display=swap" rel="stylesheet" />
-
-  <!-- Tailwind CSS -->
-  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Analytics (Replace G-XXXXXXXXXX with your ID) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
   <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          fontFamily: {
-            sans: ['"Hind Siliguri"', '"Inter"', 'sans-serif'],
-          },
-        },
-      },
-    };
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-XXXXXXXXXX');
   </script>
-
-  <!-- Meta Pixel Code -->
-  <script>
-    !function(f,b,e,v,n,t,s)
-    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-    n.queue=[];t=b.createElement(e);t.async=!0;
-    t.src=v;s=b.getElementsByTagName(e)[0];
-    s.parentNode.insertBefore(t,s)}(window, document,'script',
-    'https://connect.facebook.net/en_US/fbevents.js');
-    fbq('init', '4359430210987692');
-  </script>
-  <noscript>
-    <img height="1" width="1" style="display:none" alt=""
-      src="https://www.facebook.com/tr?id=4359430210987692&noscript=1" />
-  </noscript>
-  <!-- End Meta Pixel Code -->
 
   <style>
-    html, body {
-      font-family: 'Hind Siliguri', 'Inter', sans-serif;
-      background-color: #09090b;
-      color: #f4f4f5;
-      overflow-x: hidden;
-      width: 100%;
+    :root {
+      --bg: #0f1115;
+      --card: #181b22;
+      --text: #f3f4f6;
+      --muted: #9ca3af;
+      --accent: #ef4444;
+      --accent-hover: #dc2626;
+      --border: #2a2f3a;
+      --success: #22c55e;
     }
-    .bangla-bold {
-      font-weight: 700;
-      letter-spacing: 0.01em;
-    }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: system-ui, -apple-system, sans-serif; }
+    body { background: var(--bg); color: var(--text); line-height: 1.5; }
+    .container { max-width: 520px; margin: 0 auto; padding: 16px; }
+    header { display: flex; justify-content: space-between; align-items: center; padding: 12px 0; border-bottom: 1px solid var(--border); margin-bottom: 16px; }
+    .brand { font-size: 1.4rem; font-weight: 800; letter-spacing: 2px; cursor: pointer; user-select: none; }
+    .tagline { font-size: 0.75rem; color: var(--muted); text-transform: uppercase; letter-spacing: 1px; }
+    .hero-img-wrap { background: var(--card); border-radius: 12px; overflow: hidden; border: 1px solid var(--border); margin-bottom: 14px; aspect-ratio: 4/5; display: flex; align-items: center; justify-content: center; }
+    .hero-img-wrap img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .thumbs { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin-bottom: 18px; }
+    .thumb { border: 2px solid var(--border); border-radius: 8px; overflow: hidden; cursor: pointer; aspect-ratio: 1/1; background: var(--card); }
+    .thumb.active { border-color: var(--accent); }
+    .thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .title { font-size: 1.35rem; font-weight: 700; margin-bottom: 6px; }
+    .price-row { display: flex; align-items: baseline; gap: 10px; margin-bottom: 12px; }
+    .price { font-size: 1.6rem; font-weight: 800; color: var(--accent); }
+    .badge { font-size: 0.75rem; background: #1f2937; color: #d1d5db; padding: 4px 8px; border-radius: 6px; border: 1px solid var(--border); }
+    .features { list-style: none; background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 12px 14px; margin-bottom: 18px; font-size: 0.9rem; color: #d1d5db; }
+    .features li { margin-bottom: 6px; }
+    .features li:last-child { margin-bottom: 0; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 16px; margin-bottom: 18px; }
+    .card h2 { font-size: 1.05rem; margin-bottom: 12px; }
+    .label { display: block; font-size: 0.85rem; color: var(--muted); margin-bottom: 6px; margin-top: 10px; }
+    .options { display: flex; flex-wrap: wrap; gap: 8px; }
+    .opt-btn { background: #111318; color: var(--text); border: 1px solid var(--border); padding: 8px 12px; border-radius: 8px; cursor: pointer; font-size: 0.85rem; }
+    .opt-btn.active { border-color: var(--accent); background: rgba(239, 68, 68, 0.15); font-weight: 600; }
+    input, textarea, select { width: 100%; background: #111318; border: 1px solid var(--border); color: var(--text); padding: 11px 12px; border-radius: 8px; font-size: 0.95rem; outline: none; }
+    input:focus, textarea:focus, select:focus { border-color: var(--accent); }
+    .summary { display: flex; justify-content: space-between; font-size: 0.95rem; margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--border); }
+    .summary.total { font-weight: 800; font-size: 1.1rem; color: var(--text); border-top: none; margin-top: 4px; padding-top: 0; }
+    .cta-btn { width: 100%; background: var(--accent); color: #fff; border: none; padding: 14px; border-radius: 10px; font-size: 1.05rem; font-weight: 700; cursor: pointer; margin-top: 14px; }
+    .cta-btn:hover { background: var(--accent-hover); }
+    .cta-btn:disabled { opacity: 0.6; cursor: not-allowed; }
+    .status-msg { margin-top: 12px; padding: 10px; border-radius: 8px; font-size: 0.9rem; display: none; text-align: center; }
+    .status-msg.ok { display: block; background: rgba(34, 197, 94, 0.15); color: var(--success); border: 1px solid var(--success); }
+    .status-msg.err { display: block; background: rgba(239, 68, 68, 0.15); color: #f87171; border: 1px solid #f87171; }
+    footer { text-align: center; font-size: 0.8rem; color: var(--muted); padding: 18px 0 30px; }
+
+    /* Hidden Admin Modal */
+    .modal { display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.8); z-index: 99; padding: 16px; overflow-y: auto; }
+    .modal-box { max-width: 520px; margin: 30px auto; background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 16px; }
+    .order-item { background: #111318; border: 1px solid var(--border); border-radius: 8px; padding: 10px; margin-top: 8px; font-size: 0.85rem; }
   </style>
 </head>
-<body class="bg-zinc-950 text-zinc-100 antialiased selection:bg-red-600 selection:text-white">
+<body>
+  <div class="container">
+    <header>
+      <div>
+        <div class="brand" id="brandLogo">ZAYRO</div>
+        <div class="tagline">Wear Your Identity</div>
+      </div>
+      <span class="badge">Cash on Delivery</span>
+    </header>
 
-  <!-- Toast Notification -->
-  <div id="cart-toast" class="hidden fixed top-14 right-4 z-50 bg-emerald-600 text-white px-4 py-2.5 rounded-xl shadow-2xl text-xs sm:text-sm font-bold flex items-center gap-2 bangla-bold">
-    <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
-    <span id="cart-toast-text">কার্টে যোগ হয়েছে!</span>
-  </div>
-
-  <!-- ========================================================= -->
-  <!-- SCREEN 1: LANDING PAGE & CHECKOUT FORM                    -->
-  <!-- ========================================================= -->
-  <div id="landing-screen" class="pb-24 w-full overflow-x-hidden">
-    <!-- 1. Sticky Top Announcement Bar -->
-    <div class="sticky top-0 z-40 bg-gradient-to-r from-red-700 via-red-600 to-amber-600 text-white shadow-lg border-b border-amber-400/30">
-      <div class="max-w-5xl mx-auto px-3 py-2 text-center">
-        <p class="text-[11px] sm:text-sm font-bold tracking-wide bangla-bold leading-snug">
-          🚚 স্পেশাল অফার: সারা বাংলাদেশে ডেলিভারি চার্জ একদম ফ্রি! (350+ GSM হেভিওয়েট হুডি) 🔥
-        </p>
+    <!-- Product Gallery -->
+    <div class="hero-img-wrap">
+      <img id="mainImg" src="images/red-black.jpg" alt="ZAYRO 350 GSM Hoodie" loading="eager" decoding="async" />
+    </div>
+    <div class="thumbs">
+      <div class="thumb active" onclick="selectColor('Red/Black', 'images/red-black.jpg', this)">
+        <img src="images/red-black.jpg" alt="Red Black" loading="lazy" />
+      </div>
+      <div class="thumb" onclick="selectColor('Olive/Black', 'images/olive-black.jpg', this)">
+        <img src="images/olive-black.jpg" alt="Olive Black" loading="lazy" />
+      </div>
+      <div class="thumb" onclick="selectColor('White/Grey', 'images/white-grey.jpg', this)">
+        <img src="images/white-grey.jpg" alt="White Grey" loading="lazy" />
+      </div>
+      <div class="thumb" onclick="selectColor('Solid Black', 'images/solid-black.jpg', this)">
+        <img src="images/solid-black.jpg" alt="Solid Black" loading="lazy" />
       </div>
     </div>
 
-    <!-- Header (Admin button hidden for security) -->
-    <header class="border-b border-zinc-900 bg-zinc-950">
-      <div class="max-w-5xl mx-auto px-4 py-3.5 sm:py-4 flex items-center justify-between gap-2">
-        <div class="min-w-0">
-          <span class="text-2xl sm:text-3xl font-black tracking-[0.2em] text-white">
-            ZAY<span class="text-red-600">RO</span>
-          </span>
-          <p class="text-[10px] sm:text-xs uppercase tracking-[0.2em] text-zinc-400 font-bold truncate">
-            Wear Your Identity
-          </p>
-        </div>
+    <!-- Product Info -->
+    <h1 class="title">ZAYRO 350 GSM Regular-Fit Hoodie</h1>
+    <div class="price-row">
+      <span class="price">৳999</span>
+      <span class="badge">350 GSM Heavy Fleece</span>
+      <span class="badge">Men & Women</span>
+    </div>
 
-        <div class="flex items-center gap-2 shrink-0">
-          <button
-            type="button"
-            onclick="scrollToCheckout()"
-            class="px-3.5 py-2 rounded-lg bg-red-600 hover:bg-red-700 text-xs font-bold text-white flex items-center gap-1.5 cursor-pointer"
-          >
-            <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></svg>
-            <span>Cart (<span id="header-cart-count">1</span>)</span>
-          </button>
-        </div>
-      </div>
-    </header>
+    <ul class="features">
+      <li>• 350 GSM thick winter fleece fabric for daily warmth</li>
+      <li>• Regular-fit cut with durable stitching and soft inner lining</li>
+      <li>• Open-box parcel inspection before payment</li>
+      <li>• Easy return on defective items</li>
+    </ul>
 
-    <!-- 2. Hero Section -->
-    <section class="max-w-5xl mx-auto px-4 pt-6 pb-8 sm:pt-12 sm:pb-12">
-      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-center">
-        <!-- Left Copy -->
-        <div class="lg:col-span-6 space-y-4 sm:space-y-5 text-center lg:text-left">
-          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-red-600/15 border border-red-500/30 text-red-400 text-xs font-bold">
-            <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"/></svg>
-            Winter Exclusive Collection (350+ GSM Heavyweight)
-          </div>
+    <!-- Order Form -->
+    <div class="card" id="orderSection">
+      <h2>Place Your Order</h2>
 
-          <h1 id="hero-product-title" class="text-2xl sm:text-4xl lg:text-5xl font-black text-white leading-tight tracking-tight">
-            Olive/Black Colorblock Hoodie
-            <span class="text-red-500 block sm:inline">- 350+ GSM!</span>
-          </h1>
-
-          <p class="text-xs sm:text-base font-bold text-zinc-200 bg-zinc-900 border border-zinc-800 inline-block px-3.5 py-2 rounded-lg">
-            ✅ Free Delivery Nationwide &nbsp;|&nbsp; 🛡️ 100% Open-Box Delivery
-          </p>
-
-          <div class="pt-1 flex items-center justify-center lg:justify-start gap-4">
-            <div class="flex items-baseline gap-2 bg-zinc-900 border border-zinc-800 px-5 sm:px-6 py-2.5 sm:py-3 rounded-xl">
-              <span id="hero-price" class="text-3xl sm:text-4xl font-black text-white">৳999</span>
-              <span class="text-xs sm:text-sm text-zinc-400 font-bold">/ piece</span>
-              <span id="hero-old-price" class="ml-2 text-xs line-through text-zinc-500 font-bold">৳1,450</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- Right Product Image Card -->
-        <div class="lg:col-span-6 w-full min-w-0">
-          <div class="bg-zinc-900 border border-zinc-800 rounded-2xl p-4 sm:p-5 shadow-2xl space-y-4">
-            <div class="flex items-center justify-between gap-2">
-              <span class="text-xs font-bold uppercase tracking-wider text-zinc-400">Product Preview</span>
-              <span id="preview-badge" class="text-xs font-bold px-2.5 py-0.5 rounded-full bg-red-600 text-white">Best Seller</span>
-            </div>
-
-            <div class="aspect-square sm:aspect-[4/3] w-full rounded-xl bg-zinc-950 border border-zinc-700/60 flex items-center justify-center relative overflow-hidden">
-              <img
-                id="hero-preview-img"
-                src="https://i.postimg.cc/MHV3p3BZ/Tri-Color-Adidas-Hoodie-Display-(1).png"
-                alt="ZAYRO Hoodie"
-                fetchpriority="high"
-                decoding="async"
-                onerror="handleImgError(this, getProducts()[selectedPreviewIndex]?.id)"
-                class="w-full h-full object-contain p-1"
-              />
-              <span id="hero-preview-tag" class="absolute bottom-2 right-2 sm:bottom-2.5 sm:right-3 text-[10px] sm:text-[11px] font-bold bg-black/80 text-zinc-100 px-2.5 py-1 rounded-full border border-white/15">
-                350+ GSM • Olive/Black Colorblock Hoodie
-              </span>
-            </div>
-
-            <div>
-              <p class="text-xs text-zinc-400 mb-2 font-bold">
-                প্রোডাক্ট পছন্দ করুন: <strong id="preview-color-name" class="text-white">Olive/Black Colorblock Hoodie</strong>
-              </p>
-              <div id="swatch-container" class="flex flex-wrap gap-1.5 sm:gap-2"></div>
-            </div>
-
-            <button
-              type="button"
-              onclick="orderSelectedPreviewProduct()"
-              class="w-full py-3.5 sm:py-4 px-4 sm:px-6 rounded-xl bg-red-600 hover:bg-red-700 text-sm sm:text-lg font-extrabold text-white shadow-xl shadow-red-600/30 flex items-center justify-center gap-2 cursor-pointer bangla-bold"
-            >
-              <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
-              <span id="hero-order-btn-text">অর্ডার করুন (Order Now) — ৳999</span>
-              <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg>
-            </button>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 2.5 All Products Showcase Grid -->
-    <section class="max-w-5xl mx-auto px-4 pb-12">
-      <div class="flex flex-wrap items-center justify-between gap-2 mb-5">
-        <div>
-          <h2 class="text-xl sm:text-2xl font-extrabold text-white bangla-bold">
-            আমাদের <span class="text-red-500" id="catalog-count-label">৫টি</span> প্রিমিয়াম কালেকশন
-          </h2>
-          <p class="text-xs sm:text-sm text-zinc-400 font-bold bangla-bold">
-            যেকোনো প্রোডাক্ট এক ক্লিকেই কার্টে যোগ করুন অথবা সরাসরি অর্ডার করুন
-          </p>
-        </div>
-        <span class="text-xs font-bold px-3 py-1 rounded-full bg-emerald-500/15 border border-emerald-500/30 text-emerald-400 bangla-bold">
-          সারা বাংলাদেশে ফ্রি ডেলিভারি 🚚
-        </span>
+      <span class="label">Select Color</span>
+      <div class="options" id="colorOptions">
+        <button type="button" class="opt-btn active" data-val="Red/Black">Red/Black</button>
+        <button type="button" class="opt-btn" data-val="Olive/Black">Olive/Black</button>
+        <button type="button" class="opt-btn" data-val="White/Grey">White/Grey</button>
+        <button type="button" class="opt-btn" data-val="Solid Black">Solid Black</button>
       </div>
 
-      <div id="products-grid" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3 sm:gap-4"></div>
-    </section>
-
-    <!-- 3. Product Features & Size Guide -->
-    <section class="bg-zinc-900/50 border-y border-zinc-900 py-10 sm:py-12">
-      <div class="max-w-5xl mx-auto px-4 space-y-8 sm:space-y-10">
-        <div>
-          <h2 class="text-xl sm:text-2xl font-extrabold text-white text-center mb-6 bangla-bold">
-            কেন <span class="text-red-500">ZAYRO</span> কালেকশন সেরা?
-          </h2>
-          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5 sm:gap-4">
-            <div class="bg-zinc-900 border border-zinc-800 rounded-xl p-4 sm:p-5 space-y-2">
-              <div class="p-2.5 rounded-lg bg-red-600/15 text-red-500 inline-block">
-                <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z"/><path d="m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65"/><path d="m22 12.65-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65"/></svg>
-              </div>
-              <h3 class="font-bold text-white text-base">350+ GSM Fleece Cotton</h3>
-              <p class="text-xs text-zinc-300 font-bold leading-relaxed bangla-bold">
-                সুপার হেভিওয়েট ৩৫০+ জিএসএম ও সফট ইনসাইড ব্রাশড ফ্লিস, যা তীব্র শীতেও দিবে সর্বোচ্চ উষ্ণতা ও আরাম।
-              </p>
-            </div>
-
-            <div class="bg-zinc-900 border border-zinc-800 rounded-xl p-4 sm:p-5 space-y-2">
-              <div class="p-2.5 rounded-lg bg-red-600/15 text-red-500 inline-block">
-                <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
-              </div>
-              <h3 class="font-bold text-white text-base">3-Tone Cut & Sew Design</h3>
-              <p class="text-xs text-zinc-300 font-bold leading-relaxed bangla-bold">
-                র‍্যাগলান শোল্ডার ও ভি-কাট কালারব্লক ডিজাইন—ওয়াশ করার পরও রঙ নষ্ট হওয়ার ভয় নেই।
-              </p>
-            </div>
-
-            <div class="bg-zinc-900 border border-zinc-800 rounded-xl p-4 sm:p-5 space-y-2">
-              <div class="p-2.5 rounded-lg bg-amber-500/15 text-amber-400 inline-block">
-                <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11.562 3.266a.5.5 0 0 1 .876 0L15.39 8.87a1 1 0 0 0 1.516.294L21.183 5.5a.5.5 0 0 1 .798.519l-2.834 10.246a1 1 0 0 1-.956.734H5.81a1 1 0 0 1-.957-.734L2.02 6.02a.5.5 0 0 1 .798-.519l4.276 3.664a1 1 0 0 0 1.516-.294z"/><path d="M5 21h14"/></svg>
-              </div>
-              <h3 class="font-bold text-white text-base">10-Year ZAYRO VIP Membership</h3>
-              <p class="text-xs text-zinc-300 font-bold leading-relaxed bangla-bold">
-                প্রথম অর্ডারেই পাচ্ছেন VIP কার্ড ও পরবর্তী সকল অর্ডারে ১০% নিশ্চিত ছাড়!
-              </p>
-            </div>
-
-            <div class="bg-zinc-900 border border-zinc-800 rounded-xl p-4 sm:p-5 space-y-2">
-              <div class="p-2.5 rounded-lg bg-emerald-500/15 text-emerald-400 inline-block">
-                <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"/><path d="M15 18H9"/><path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.624l-3.48-4.35A1 1 0 0 0 17.52 8H14"/><circle cx="17" cy="18" r="2"/><circle cx="7" cy="18" r="2"/></svg>
-              </div>
-              <h3 class="font-bold text-white text-base">Free Delivery Nationwide</h3>
-              <p class="text-xs text-zinc-300 font-bold leading-relaxed bangla-bold">
-                ১টি বা একাধিক—যেকোনো অর্ডারেই সারা বাংলাদেশে ডেলিভারি চার্জ একদম ফ্রি!
-              </p>
-            </div>
-          </div>
-        </div>
-
-        <!-- Quick Product List & Size Chart -->
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-5 sm:gap-6">
-          <div class="bg-zinc-900 border border-zinc-800 rounded-xl p-4 sm:p-5">
-            <h3 class="text-base font-bold text-white mb-4 flex items-center gap-2 bangla-bold">
-              <svg class="w-4 h-4 text-red-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"/></svg>
-              Available Products (প্রোডাক্টসমূহ)
-            </h3>
-            <div id="color-guide-list" class="grid grid-cols-1 sm:grid-cols-2 gap-2.5"></div>
-          </div>
-
-          <div class="bg-zinc-900 border border-zinc-800 rounded-xl p-4 sm:p-5">
-            <h3 class="text-base font-bold text-white mb-4 flex items-center gap-2 bangla-bold">
-              <svg class="w-4 h-4 text-red-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21.3 15.3a2.4 2.4 0 0 1 0 3.4l-2.6 2.6a2.4 2.4 0 0 1-3.4 0L2.7 8.7a2.41 2.41 0 0 1 0-3.4l2.6-2.6a2.41 2.41 0 0 1 3.4 0Z"/><path d="m14.5 12.5 2-2"/><path d="m11.5 9.5 2-2"/><path d="m8.5 6.5 2-2"/><path d="m17.5 15.5 2-2"/></svg>
-              Size Chart (Asian Standard Fit)
-            </h3>
-            <div class="overflow-x-auto rounded-lg border border-zinc-800">
-              <table class="w-full text-xs sm:text-sm text-left">
-                <thead class="bg-zinc-950 text-zinc-300 text-xs uppercase font-bold">
-                  <tr>
-                    <th class="px-3 sm:px-4 py-2.5">Size</th>
-                    <th class="px-3 sm:px-4 py-2.5">Chest (বুক)</th>
-                    <th class="px-3 sm:px-4 py-2.5">Length (লম্বা)</th>
-                  </tr>
-                </thead>
-                <tbody class="divide-y divide-zinc-800 bg-zinc-900/50 font-bold">
-                  <tr><td class="px-3 sm:px-4 py-2.5 text-white">M</td><td class="px-3 sm:px-4 py-2.5 text-zinc-300">39"</td><td class="px-3 sm:px-4 py-2.5 text-zinc-300">27"</td></tr>
-                  <tr><td class="px-3 sm:px-4 py-2.5 text-white">L</td><td class="px-3 sm:px-4 py-2.5 text-zinc-300">41"</td><td class="px-3 sm:px-4 py-2.5 text-zinc-300">28"</td></tr>
-                  <tr><td class="px-3 sm:px-4 py-2.5 text-white">XL</td><td class="px-3 sm:px-4 py-2.5 text-zinc-300">43"</td><td class="px-3 sm:px-4 py-2.5 text-zinc-300">29"</td></tr>
-                  <tr><td class="px-3 sm:px-4 py-2.5 text-white">XXL</td><td class="px-3 sm:px-4 py-2.5 text-zinc-300">45"</td><td class="px-3 sm:px-4 py-2.5 text-zinc-300">30"</td></tr>
-                </tbody>
-              </table>
-            </div>
-          </div>
-        </div>
+      <span class="label">Select Size</span>
+      <div class="options" id="sizeOptions">
+        <button type="button" class="opt-btn" data-val="M">M</button>
+        <button type="button" class="opt-btn active" data-val="L">L</button>
+        <button type="button" class="opt-btn" data-val="XL">XL</button>
+        <button type="button" class="opt-btn" data-val="XXL">XXL</button>
       </div>
-    </section>
 
-    <!-- 4. Multi-Product Cart & Checkout Form -->
-    <section id="checkout-section" class="max-w-3xl mx-auto px-3 sm:px-4 pt-10 sm:pt-12 pb-8">
-      <div class="bg-zinc-900 border border-zinc-800 rounded-2xl shadow-2xl overflow-hidden">
-        <div class="bg-gradient-to-r from-red-600 to-red-700 px-4 sm:px-6 py-4 text-center">
-          <h2 class="text-lg sm:text-2xl font-extrabold text-white bangla-bold">
-            অর্ডার কনফার্ম করতে নিচের ফর্মটি পূরণ করুন
-          </h2>
-          <p class="text-xs sm:text-sm text-red-100 mt-1 font-bold bangla-bold">
-            সারা বাংলাদেশে ফ্রি ডেলিভারি • প্রোডাক্ট হাতে পেয়ে টাকা পরিশোধ করুন
-          </p>
+      <form id="orderForm">
+        <label class="label" for="qty">Quantity</label>
+        <select id="qty">
+          <option value="1">1 Piece (৳999)</option>
+          <option value="2">2 Pieces (৳1,998)</option>
+          <option value="3">3 Pieces (৳2,997)</option>
+        </select>
+
+        <label class="label" for="name">Full Name</label>
+        <input id="name" type="text" placeholder="Your full name" required />
+
+        <label class="label" for="phone">Mobile Number</label>
+        <input id="phone" type="tel" placeholder="01XXXXXXXXX" required />
+
+        <label class="label" for="address">Full Delivery Address</label>
+        <textarea id="address" rows="2" placeholder="House, Road, Area, Thana, District" required></textarea>
+
+        <label class="label" for="zone">Delivery Area</label>
+        <select id="zone">
+          <option value="70">Inside Dhaka (৳70)</option>
+          <option value="120">Outside Dhaka (৳120)</option>
+        </select>
+
+        <div class="summary">
+          <span>Subtotal</span>
+          <span id="subText">৳999</span>
+        </div>
+        <div class="summary" style="border-top:none; margin-top:4px; padding-top:0;">
+          <span>Delivery Charge</span>
+          <span id="delText">৳70</span>
+        </div>
+        <div class="summary total">
+          <span>Total Payable (COD)</span>
+          <span id="totText">৳1,069</span>
         </div>
 
-        <form id="checkout-form" class="p-4 sm:p-8 space-y-6">
-          <!-- Step 1: Dynamic Cart Items -->
-          <div class="space-y-3">
-            <div class="flex items-center justify-between gap-2">
-              <label class="text-xs sm:text-sm font-bold text-zinc-100 flex items-center gap-2 bangla-bold">
-                <svg class="w-4 h-4 text-red-500 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
-                ১. আপনার কার্ট (প্রোডাক্ট ও সাইজ)
-              </label>
-              <span id="item-count-badge" class="text-xs font-bold text-zinc-400 shrink-0">1 Item Selected</span>
-            </div>
+        <button type="submit" class="cta-btn" id="submitBtn">Order Now</button>
+        <div id="statusMsg" class="status-msg"></div>
+      </form>
+    </div>
 
-            <div id="items-container" class="space-y-3"></div>
-
-            <button
-              type="button"
-              onclick="addItem()"
-              class="w-full py-3 px-3 rounded-xl border border-dashed border-amber-500/60 bg-amber-500/10 hover:bg-amber-500/20 text-amber-300 text-xs sm:text-sm font-bold flex items-center justify-center gap-2 cursor-pointer"
-            >
-              <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M12 5v14"/></svg>
-              + Add another product (আরো প্রোডাক্ট যোগ করুন)
-            </button>
-          </div>
-
-          <!-- Step 2: Customer Info -->
-          <div class="space-y-4 pt-4 border-t border-zinc-800">
-            <label class="text-xs sm:text-sm font-bold text-zinc-100 flex items-center gap-2 bangla-bold">
-              <svg class="w-4 h-4 text-red-500 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
-              ২. আপনার ঠিকানা ও তথ্য দিন
-            </label>
-
-            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-              <div>
-                <label class="block text-xs font-bold text-zinc-300 mb-1.5 bangla-bold">
-                  আপনার সম্পূর্ণ নাম (Full Name) *
-                </label>
-                <input
-                  id="cust-name"
-                  type="text"
-                  required
-                  placeholder="যেমন: রিফাত আহমেদ"
-                  class="w-full bg-zinc-950 border border-zinc-700 rounded-lg px-3.5 py-2.5 text-base sm:text-sm font-bold text-white placeholder:text-zinc-600 focus:outline-none focus:border-red-500"
-                />
-              </div>
-
-              <div>
-                <label class="block text-xs font-bold text-zinc-300 mb-1.5 bangla-bold">
-                  মোবাইল নম্বর (Phone Number) *
-                </label>
-                <input
-                  id="cust-phone"
-                  type="tel"
-                  required
-                  placeholder="01XXXXXXXXX"
-                  class="w-full bg-zinc-950 border border-zinc-700 rounded-lg px-3.5 py-2.5 text-base sm:text-sm font-bold text-white placeholder:text-zinc-600 focus:outline-none focus:border-red-500"
-                />
-              </div>
-            </div>
-
-            <div>
-              <label class="block text-xs font-bold text-zinc-300 mb-1.5 bangla-bold">
-                সম্পূর্ণ ডেলিভারি ঠিকানা (Full Address) *
-              </label>
-              <textarea
-                id="cust-address"
-                rows="2"
-                required
-                placeholder="বাসা/রোড নং, এলাকা, থানা এবং জেলা লিখুন..."
-                class="w-full bg-zinc-950 border border-zinc-700 rounded-lg px-3.5 py-2.5 text-base sm:text-sm font-bold text-white placeholder:text-zinc-600 focus:outline-none focus:border-red-500"
-              ></textarea>
-            </div>
-          </div>
-
-          <!-- Step 3: Delivery Options -->
-          <div class="space-y-3 pt-4 border-t border-zinc-800">
-            <label class="text-xs sm:text-sm font-bold text-zinc-100 flex items-center gap-2 bangla-bold">
-              <svg class="w-4 h-4 text-red-500 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"/><path d="M15 18H9"/><path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.624l-3.48-4.35A1 1 0 0 0 17.52 8H14"/><circle cx="17" cy="18" r="2"/><circle cx="7" cy="18" r="2"/></svg>
-              ৩. ডেলিভারি এরিয়া সিলেক্ট করুন (সারা বাংলাদেশে ফ্রি!)
-            </label>
-
-            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-              <label class="flex items-center justify-between p-3.5 rounded-xl border border-zinc-800 bg-zinc-950 hover:border-zinc-700 cursor-pointer">
-                <div class="flex items-center gap-2.5">
-                  <input type="radio" name="deliveryArea" value="dhaka" checked onchange="setDeliveryArea('dhaka')" class="accent-red-600 w-4 h-4" />
-                  <span class="text-sm font-bold text-white">Inside Dhaka</span>
-                </div>
-                <span id="dhaka-fee-label" class="text-sm font-bold text-emerald-400">
-                  <span class="line-through text-zinc-500 mr-1.5">৳70</span>FREE
-                </span>
-              </label>
-
-              <label class="flex items-center justify-between p-3.5 rounded-xl border border-zinc-800 bg-zinc-950 hover:border-zinc-700 cursor-pointer">
-                <div class="flex items-center gap-2.5">
-                  <input type="radio" name="deliveryArea" value="outside" onchange="setDeliveryArea('outside')" class="accent-red-600 w-4 h-4" />
-                  <span class="text-sm font-bold text-white">Outside Dhaka</span>
-                </div>
-                <span id="outside-fee-label" class="text-sm font-bold text-emerald-400">
-                  <span class="line-through text-zinc-500 mr-1.5">৳120</span>FREE
-                </span>
-              </label>
-            </div>
-          </div>
-
-          <!-- Step 4: Payment Method (COD / bKash / Nagad) -->
-          <div class="space-y-3 pt-4 border-t border-zinc-800">
-            <label class="text-xs sm:text-sm font-bold text-zinc-100 flex items-center gap-2 bangla-bold">
-              <svg class="w-4 h-4 text-red-500 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1"/><path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4"/></svg>
-              ৪. পেমেন্ট মেথড সিলেক্ট করুন
-            </label>
-
-            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
-              <label id="pay-card-cod" class="flex items-center gap-2.5 p-3.5 rounded-xl border border-red-500 bg-red-600/10 cursor-pointer">
-                <input type="radio" name="paymentMethod" value="COD" checked onchange="setPaymentMethod('COD')" class="accent-red-600 w-4 h-4" />
-                <div>
-                  <p class="text-sm font-bold text-white">Cash on Delivery</p>
-                  <p class="text-[11px] font-bold text-zinc-400 bangla-bold">হাতে পেয়ে টাকা দিন</p>
-                </div>
-              </label>
-
-              <label id="pay-card-bkash" class="flex items-center gap-2.5 p-3.5 rounded-xl border border-zinc-800 bg-zinc-950 cursor-pointer">
-                <input type="radio" name="paymentMethod" value="bKash" onchange="setPaymentMethod('bKash')" class="accent-pink-500 w-4 h-4" />
-                <div>
-                  <p class="text-sm font-bold text-pink-400">bKash (বিকাশ)</p>
-                  <p class="text-[11px] font-bold text-zinc-400 bangla-bold">Send Money</p>
-                </div>
-              </label>
-
-              <label id="pay-card-nagad" class="flex items-center gap-2.5 p-3.5 rounded-xl border border-zinc-800 bg-zinc-950 cursor-pointer">
-                <input type="radio" name="paymentMethod" value="Nagad" onchange="setPaymentMethod('Nagad')" class="accent-orange-500 w-4 h-4" />
-                <div>
-                  <p class="text-sm font-bold text-orange-400">Nagad (নগদ)</p>
-                  <p class="text-[11px] font-bold text-zinc-400 bangla-bold">Send Money</p>
-                </div>
-              </label>
-            </div>
-
-            <!-- bKash / Nagad Instructions Box WITH COPY BUTTON -->
-            <div id="mfs-box" class="hidden bg-zinc-950 border border-pink-500/40 rounded-xl p-4 space-y-3">
-              <div class="text-xs sm:text-sm font-bold text-zinc-200 leading-relaxed bangla-bold">
-                <p id="mfs-instruction"></p>
-                <div class="mt-2 text-amber-400 flex flex-wrap items-center gap-2">
-                  <span>আমাদের <span id="mfs-label-name">bKash</span> নম্বর:</span>
-                  <div class="inline-flex items-center gap-2 bg-zinc-900 border border-zinc-700 rounded-lg px-2.5 py-1">
-                    <span id="mfs-merchant-number" class="text-white text-base select-all font-extrabold tracking-wide">01940080878</span>
-                    <button
-                      type="button"
-                      id="copy-mfs-btn"
-                      onclick="copyMerchantNumber()"
-                      class="px-2.5 py-1 rounded-md bg-pink-600 hover:bg-pink-700 text-white text-xs font-bold flex items-center gap-1 cursor-pointer"
-                    >
-                      <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>
-                      <span>Copy</span>
-                    </button>
-                  </div>
-                </div>
-              </div>
-              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-                <div>
-                  <label class="block text-xs font-bold text-zinc-300 mb-1 bangla-bold">যে নম্বর থেকে টাকা পাঠিয়েছেন *</label>
-                  <input id="mfs-sender" type="tel" placeholder="01XXXXXXXXX" class="w-full bg-zinc-900 border border-zinc-700 rounded-lg px-3 py-2 text-base sm:text-sm font-bold text-white focus:outline-none focus:border-pink-500" />
-                </div>
-                <div>
-                  <label class="block text-xs font-bold text-zinc-300 mb-1 bangla-bold">Transaction ID (TrxID) *</label>
-                  <input id="mfs-trxid" type="text" placeholder="যেমন: 9H7A2K..." class="w-full bg-zinc-900 border border-zinc-700 rounded-lg px-3 py-2 text-base sm:text-sm font-bold text-white uppercase focus:outline-none focus:border-pink-500" />
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- Dynamic Order Summary -->
-          <div class="bg-zinc-950 border border-zinc-800 rounded-xl p-4 sm:p-5 space-y-2.5">
-            <div class="flex justify-between text-sm text-zinc-300 font-bold">
-              <span id="summary-subtotal-label">Subtotal (1 Item)</span>
-              <span id="summary-subtotal" class="text-white">৳999</span>
-            </div>
-
-            <div class="flex justify-between items-center text-sm text-zinc-300 font-bold">
-              <span>Delivery Charge</span>
-              <div id="summary-delivery"><span class="font-bold text-emerald-400">FREE (৳0)</span></div>
-            </div>
-
-            <div id="free-delivery-banner" class="bg-emerald-500/10 border border-emerald-500/30 rounded-lg px-3 py-2 text-center">
-              <p class="text-xs sm:text-sm font-bold text-emerald-400 bangla-bold">
-                🎉 সারা বাংলাদেশে ডেলিভারি চার্জ একদম ফ্রি!
-              </p>
-            </div>
-
-            <div class="pt-3 border-t border-zinc-800 flex justify-between items-center">
-              <span class="text-base font-extrabold text-white">Grand Total</span>
-              <span id="summary-total" class="text-2xl font-black text-red-500">৳999</span>
-            </div>
-          </div>
-
-          <div id="form-error" class="hidden p-3 rounded-lg bg-red-600/15 border border-red-500/40 text-red-300 text-xs sm:text-sm font-bold text-center bangla-bold"></div>
-
-          <button
-            type="submit"
-            id="submit-order-btn"
-            class="w-full py-4 px-4 sm:px-6 rounded-xl bg-red-600 hover:bg-red-700 text-white font-extrabold text-sm sm:text-lg shadow-xl shadow-red-600/25 flex items-center justify-center gap-2 cursor-pointer bangla-bold"
-          >
-            <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg>
-            <span id="submit-btn-text">অর্ডার কনফার্ম করুন (Cash on Delivery) — ৳999</span>
-          </button>
-
-          <p class="text-center text-xs text-zinc-400 font-bold bangla-bold">
-            ১০০% ওপেন-বক্স ডেলিভারি • প্রোডাক্ট হাতে পেয়ে চেক করে টাকা পরিশোধ করবেন
-          </p>
-        </form>
-      </div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="max-w-5xl mx-auto px-4 py-8 text-center border-t border-zinc-900 text-xs text-zinc-500 font-bold space-y-1">
-      <p class="text-zinc-300 tracking-widest uppercase">ZAYRO — Wear Your Identity</p>
-      <p class="text-emerald-400">WhatsApp Support: 01940080878</p>
-      <p>© 2026 ZAYRO Bangladesh. All rights reserved.</p>
+    <footer>
+      &copy; 2026 ZAYRO Bangladesh. All rights reserved.
     </footer>
   </div>
 
-  <!-- ========================================================= -->
-  <!-- ফ্লোটিং WhatsApp সাপোর্ট বাটন                               -->
-  <!-- ========================================================= -->
-  <div class="fixed bottom-5 right-5 z-50">
-    <a href="https://wa.me/8801940080878?text=Ami%20ZAYRO%20theke%20350%2B%20GSM%20Hoodie%20order%20korte%20chai."
-       target="_blank"
-       rel="noopener noreferrer"
-       onclick="trackWhatsAppContact()"
-       class="flex items-center gap-2.5 bg-[#25D366] hover:bg-[#20ba5a] text-white px-4 py-3 rounded-full shadow-2xl">
-      <svg class="w-6 h-6 shrink-0" viewBox="0 0 24 24" fill="currentColor"><path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5l-1.406 5.141 5.266-1.375c1.469.797 3.109 1.219 4.766 1.219 5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2zm5.813 14.125c-.25.703-1.438 1.344-2 1.422-.531.078-1.203.109-1.938-.125-.453-.141-1.031-.344-1.766-.656-3.094-1.328-5.109-4.453-5.266-4.656-.156-.203-1.266-1.688-1.266-3.219s.797-2.281 1.078-2.594c.281-.313.609-.391.813-.391.203 0 .406 0 .578.016.188.016.438-.078.688.531.25.609.859 2.094.938 2.25.078.156.125.344.016.547-.109.203-.156.344-.313.531-.156.188-.328.422-.469.563-.156.156-.328.328-.141.656.188.328.844 1.391 1.813 2.25 1.25 1.109 2.297 1.453 2.625 1.609.328.156.516.125.703-.094.188-.219.813-.953 1.031-1.281.219-.328.438-.266.734-.156.297.109 1.891.891 2.219 1.047.328.156.547.234.625.375.078.141.078.813-.172 1.516z"/></svg>
-      <span class="font-bold text-xs md:text-sm tracking-wide hidden sm:inline bangla-bold">সাপোর্ট প্রয়োজন?</span>
-    </a>
-  </div>
-
-  <!-- ========================================================= -->
-  <!-- SCREEN 2: THANK YOU / CONFIRMATION SCREEN                 -->
-  <!-- ========================================================= -->
-  <div id="thankyou-screen" class="hidden min-h-screen bg-zinc-950 text-zinc-100 flex items-center justify-center p-3 sm:p-6">
-    <div class="w-full max-w-xl bg-zinc-900 border border-zinc-800 rounded-2xl shadow-2xl overflow-hidden">
-      <div class="h-2 bg-gradient-to-r from-emerald-500 via-green-400 to-emerald-600"></div>
-
-      <div class="p-5 sm:p-8 text-center">
-        <div class="mx-auto w-14 h-14 sm:w-16 sm:h-16 rounded-full bg-emerald-500/15 border border-emerald-500/30 flex items-center justify-center mb-4">
-          <svg class="w-8 h-8 sm:w-10 sm:h-10 text-emerald-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
-        </div>
-
-        <span class="inline-block px-3 py-1 rounded-full bg-zinc-800 border border-zinc-700 text-xs font-bold tracking-wider uppercase text-zinc-300 mb-3">
-          Order ID: <span id="ty-order-id" class="text-white font-black">ORD-1045</span>
-        </span>
-
-        <h1 class="text-xl sm:text-3xl font-extrabold text-white leading-snug mb-2 bangla-bold">
-          আপনার অর্ডারটি সফলভাবে কনফার্ম হয়েছে!
-        </h1>
-        <p class="text-sm text-zinc-300 font-bold bangla-bold">
-          ধন্যবাদ <span id="ty-cust-name" class="text-white"></span>, ZAYRO-এর সাথে থাকার জন্য।
-        </p>
+  <!-- Hidden Admin Panel (Tap ZAYRO logo 5 times, PIN: 2611) -->
+  <div class="modal" id="adminModal">
+    <div class="modal-box">
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;">
+        <strong>ZAYRO Admin Orders</strong>
+        <button onclick="document.getElementById('adminModal').style.display='none'" style="background:none;border:none;color:#fff;font-size:1.2rem;cursor:pointer;">&times;</button>
       </div>
-
-      <div class="mx-4 sm:mx-8 mb-6 bg-zinc-950 border border-zinc-800 rounded-xl p-4 sm:p-5 space-y-4">
-        <div class="flex flex-wrap items-center justify-between gap-2 border-b border-zinc-800 pb-3">
-          <h2 class="text-sm font-bold uppercase tracking-wider text-zinc-300">Order Summary</h2>
-          <span id="ty-payment-badge" class="text-xs px-2.5 py-0.5 rounded bg-red-600/20 text-red-400 border border-red-500/30 font-bold">COD</span>
-        </div>
-
-        <div id="ty-items-list" class="space-y-2.5"></div>
-
-        <div class="border-t border-zinc-800 pt-3 space-y-1.5 text-sm font-bold">
-          <div class="flex justify-between text-zinc-400">
-            <span>Subtotal</span>
-            <span id="ty-subtotal">৳999</span>
-          </div>
-          <div class="flex justify-between text-zinc-400">
-            <span>Delivery</span>
-            <span id="ty-delivery"><span class="text-emerald-400">FREE (৳0)</span></span>
-          </div>
-          <div class="flex justify-between text-base font-extrabold text-white pt-2 border-t border-zinc-800">
-            <span>Total Bill</span>
-            <span id="ty-total" class="text-red-500 text-lg">৳999</span>
-          </div>
-        </div>
-
-        <div id="ty-customer-meta" class="border-t border-zinc-800 pt-3 text-xs text-zinc-300 font-bold space-y-1 break-words"></div>
-      </div>
-
-      <div class="px-4 sm:px-8 pb-8 space-y-3">
-        <div class="bg-zinc-800/60 border border-zinc-700/70 rounded-xl p-4 flex items-start gap-3">
-          <svg class="w-5 h-5 text-emerald-400 shrink-0 mt-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m16 16 2 2 4-4"/><path d="M21 10V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l2-1.14"/><path d="m7.5 4.27 9 5.15"/><polyline points="3.29 7 12 12 20.71 7"/><line x1="12" x2="12" y1="22" y2="12"/></svg>
-          <p class="text-xs sm:text-sm text-zinc-100 font-bold leading-relaxed bangla-bold">
-            আপনার ঠিকানায় খুব দ্রুত পার্সেল পৌঁছে যাবে। পার্সেল খুলে চেক করে পেমেন্ট করবেন। প্রয়োজনে WhatsApp: 01940080878
-          </p>
-        </div>
-
-        <div class="bg-gradient-to-r from-amber-500/15 via-red-600/15 to-amber-500/15 border border-amber-500/40 rounded-xl p-4 flex items-start gap-3">
-          <svg class="w-5 h-5 text-amber-400 shrink-0 mt-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11.562 3.266a.5.5 0 0 1 .876 0L15.39 8.87a1 1 0 0 0 1.516.294L21.183 5.5a.5.5 0 0 1 .798.519l-2.834 10.246a1 1 0 0 1-.956.734H5.81a1 1 0 0 1-.957-.734L2.02 6.02a.5.5 0 0 1 .798-.519l4.276 3.664a1 1 0 0 0 1.516-.294z"/><path d="M5 21h14"/></svg>
-          <p class="text-xs sm:text-sm text-amber-100 font-bold leading-relaxed bangla-bold">
-            🎉 ZAYRO-তে প্রথম অর্ডারের জন্য আপনাকে আমাদের 10-Year VIP মেম্বারশিপ দেওয়া হলো! পরবর্তী যেকোনো অর্ডারে পাবেন ১০% নিশ্চিত ছাড়!
-          </p>
-        </div>
-
-        <button
-          type="button"
-          onclick="location.reload()"
-          class="w-full py-3 rounded-xl bg-zinc-800 hover:bg-zinc-700 text-xs font-bold text-zinc-300 cursor-pointer"
-        >
-          Back to Storefront
-        </button>
-      </div>
+      <div id="adminList"></div>
     </div>
   </div>
 
-  <!-- ========================================================= -->
-  <!-- HIDDEN ADMIN PANEL (Shortcut: Ctrl+Shift+A or #admin2611)  -->
-  <!-- ========================================================= -->
-  <div id="admin-modal" class="hidden fixed inset-0 z-50 bg-black/90 flex items-center justify-center p-2 sm:p-6 overflow-y-auto">
-    <div class="w-full max-w-6xl bg-zinc-900 border border-zinc-700 rounded-2xl shadow-2xl overflow-hidden my-auto max-h-[92vh] flex flex-col">
-      <div class="px-4 sm:px-5 py-3.5 sm:py-4 bg-zinc-950 border-b border-zinc-800 flex items-center justify-between gap-2">
-        <div class="flex items-center gap-2 min-w-0">
-          <svg class="w-5 h-5 text-red-500 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg>
-          <h2 class="text-sm sm:text-lg font-extrabold text-white truncate">ZAYRO Admin & GA4/CAPI Server Console</h2>
-        </div>
-        <button onclick="closeAdminModal()" class="p-1.5 rounded-lg bg-zinc-800 hover:bg-zinc-700 text-zinc-300 cursor-pointer shrink-0">
-          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
-        </button>
-      </div>
-
-      <!-- Admin Login View -->
-      <div id="admin-login-view" class="p-6 sm:p-8 text-center space-y-4">
-        <p class="text-sm font-bold text-zinc-300 bangla-bold">অ্যাডমিন প্যানেলে প্রবেশ করতে PIN দিন</p>
-        <div class="max-w-xs mx-auto flex gap-2">
-          <input id="admin-pin-input" type="password" placeholder="Enter PIN" class="flex-1 min-w-0 bg-zinc-950 border border-zinc-700 rounded-lg px-3 py-2 text-base sm:text-sm font-bold text-white focus:outline-none focus:border-red-500" />
-          <button onclick="loginAdmin()" class="px-4 py-2 rounded-lg bg-red-600 hover:bg-red-700 text-sm font-bold text-white cursor-pointer shrink-0">Login</button>
-        </div>
-        <p id="admin-pin-error" class="hidden text-xs font-bold text-red-400">ভুল PIN! আবার চেষ্টা করুন।</p>
-      </div>
-
-      <!-- Admin Dashboard Content -->
-      <div id="admin-dashboard-view" class="hidden flex-1 overflow-y-auto overflow-x-hidden p-4 sm:p-5 space-y-5">
-        <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
-          <div class="bg-zinc-950 border border-zinc-800 p-3.5 rounded-xl">
-            <p class="text-[11px] text-zinc-400 font-bold">Total Orders</p>
-            <p id="stat-orders" class="text-xl sm:text-2xl font-black text-white mt-1">0</p>
-          </div>
-          <div class="bg-zinc-950 border border-zinc-800 p-3.5 rounded-xl">
-            <p class="text-[11px] text-zinc-400 font-bold">Total Revenue</p>
-            <p id="stat-revenue" class="text-xl sm:text-2xl font-black text-emerald-400 mt-1">৳0</p>
-          </div>
-          <div class="bg-zinc-950 border border-zinc-800 p-3.5 rounded-xl">
-            <p class="text-[11px] text-zinc-400 font-bold">Active Products</p>
-            <p id="stat-products" class="text-xl sm:text-2xl font-black text-amber-400 mt-1">5 / 5</p>
-          </div>
-          <div class="bg-zinc-950 border border-zinc-800 p-3.5 rounded-xl">
-            <p class="text-[11px] text-zinc-400 font-bold">Server + Pixel Events</p>
-            <p id="stat-events" class="text-xl sm:text-2xl font-black text-blue-400 mt-1">0</p>
-          </div>
-        </div>
-
-        <div class="flex flex-wrap gap-2 border-b border-zinc-800 pb-3">
-          <button onclick="switchAdminTab('orders')" id="tab-btn-orders" class="px-3 sm:px-4 py-2 rounded-lg bg-red-600 text-white text-xs font-bold cursor-pointer">📦 Orders List</button>
-          <button onclick="switchAdminTab('products')" id="tab-btn-products" class="px-3 sm:px-4 py-2 rounded-lg bg-zinc-800 text-zinc-300 text-xs font-bold cursor-pointer">🛍️ Manage Products (5)</button>
-          <button onclick="switchAdminTab('tracker')" id="tab-btn-tracker" class="px-3 sm:px-4 py-2 rounded-lg bg-zinc-800 text-zinc-300 text-xs font-bold cursor-pointer">📊 Server Analytics (GA4 & CAPI)</button>
-          <button onclick="switchAdminTab('settings')" id="tab-btn-settings" class="px-3 sm:px-4 py-2 rounded-lg bg-zinc-800 text-zinc-300 text-xs font-bold cursor-pointer">⚙️ Telegram & Payment Settings</button>
-        </div>
-
-        <!-- Tab 1: Orders -->
-        <div id="admin-tab-orders" class="space-y-3">
-          <div class="flex justify-between items-center gap-2">
-            <h3 class="text-sm font-bold text-white">Customer Orders</h3>
-            <button onclick="exportOrdersCSV()" class="px-3 py-1.5 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-xs font-bold text-white cursor-pointer">Export CSV</button>
-          </div>
-          <div id="admin-orders-list" class="space-y-2.5"></div>
-        </div>
-
-        <!-- Tab 2: Manage 5 Products -->
-        <div id="admin-tab-products" class="hidden space-y-4">
-          <div class="bg-zinc-950 border border-zinc-800 rounded-xl p-4 flex flex-wrap items-center justify-between gap-3">
-            <div>
-              <h3 class="text-sm font-bold text-white">৫টি প্রোডাক্ট ম্যানেজার (Add / Edit / Upload Image)</h3>
-              <p class="text-xs text-zinc-400 font-bold bangla-bold mt-0.5">
-                এখান থেকে সর্বোচ্চ ৫টি প্রোডাক্টের নাম, দাম, ব্যাজ ও ছবি (HTTPS URL বা আপলোড) সেট করতে পারবেন।
-              </p>
-            </div>
-            <div class="flex flex-wrap gap-2">
-              <button
-                type="button"
-                id="admin-add-product-btn"
-                onclick="adminAddProductSlot()"
-                class="px-3 py-2 rounded-lg bg-amber-600 hover:bg-amber-700 text-xs font-bold text-white cursor-pointer"
-              >
-                + Add Product
-              </button>
-              <button
-                type="button"
-                onclick="adminResetDefaultProducts()"
-                class="px-3 py-2 rounded-lg bg-zinc-800 hover:bg-zinc-700 text-xs font-bold text-zinc-300 cursor-pointer"
-              >
-                Reset Default 5
-              </button>
-            </div>
-          </div>
-
-          <div id="admin-products-editor" class="space-y-3"></div>
-
-          <div class="flex justify-end">
-            <button
-              type="button"
-              onclick="saveAdminProducts()"
-              class="px-5 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-sm font-bold text-white cursor-pointer"
-            >
-              ✅ Save & Update Storefront
-            </button>
-          </div>
-        </div>
-
-        <!-- Tab 3: Google Analytics Style Server-Side Tracker -->
-        <div id="admin-tab-tracker" class="hidden space-y-4">
-          <!-- GA4 Style KPI Row -->
-          <div class="grid grid-cols-2 sm:grid-cols-5 gap-2.5">
-            <div class="bg-zinc-950 border border-zinc-800 rounded-xl p-3">
-              <p class="text-[10px] uppercase tracking-wider text-zinc-400 font-bold">Page Views</p>
-              <p id="ga-kpi-pageview" class="text-lg font-black text-sky-400 mt-0.5">0</p>
-            </div>
-            <div class="bg-zinc-950 border border-zinc-800 rounded-xl p-3">
-              <p class="text-[10px] uppercase tracking-wider text-zinc-400 font-bold">Add To Cart</p>
-              <p id="ga-kpi-atc" class="text-lg font-black text-amber-400 mt-0.5">0</p>
-            </div>
-            <div class="bg-zinc-950 border border-zinc-800 rounded-xl p-3">
-              <p class="text-[10px] uppercase tracking-wider text-zinc-400 font-bold">Checkouts</p>
-              <p id="ga-kpi-ic" class="text-lg font-black text-purple-400 mt-0.5">0</p>
-            </div>
-            <div class="bg-zinc-950 border border-zinc-800 rounded-xl p-3">
-              <p class="text-[10px] uppercase tracking-wider text-zinc-400 font-bold">Purchases</p>
-              <p id="ga-kpi-purchase" class="text-lg font-black text-emerald-400 mt-0.5">0</p>
-            </div>
-            <div class="bg-zinc-950 border border-zinc-800 rounded-xl p-3 col-span-2 sm:col-span-1">
-              <p class="text-[10px] uppercase tracking-wider text-zinc-400 font-bold">Tracked Revenue</p>
-              <p id="ga-kpi-rev" class="text-lg font-black text-red-400 mt-0.5">৳0</p>
-            </div>
-          </div>
-
-          <!-- GA4 & Server CAPI Config -->
-          <div class="bg-zinc-950 border border-zinc-800 rounded-xl p-4 space-y-3">
-            <div class="flex flex-wrap items-center justify-between gap-2">
-              <div>
-                <h3 class="text-sm font-bold text-white">Google Analytics 4 (GA4 MP) & Meta CAPI Server Config</h3>
-                <p class="text-xs text-zinc-400 font-bold bangla-bold mt-0.5">
-                  Meta Pixel: <span class="text-emerald-400">4359430210987692</span> • Session ID: <span id="ga-session-id" class="text-sky-400 font-mono"></span>
-                </p>
-              </div>
-              <button type="button" onclick="sendTestServerEvent()" class="px-3 py-1.5 rounded-lg bg-amber-600 hover:bg-amber-700 text-xs font-bold text-white cursor-pointer">
-                ⚡ Fire Test Server Event
-              </button>
-            </div>
-
-            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-              <div>
-                <label class="block text-[11px] font-bold text-sky-400 mb-1">GA4 Measurement ID</label>
-                <input id="cfg-ga4-id" type="text" placeholder="G-XXXXXXXXXX" class="w-full bg-zinc-900 border border-zinc-700 rounded-lg px-3 py-2 text-xs font-bold text-white" />
-              </div>
-              <div>
-                <label class="block text-[11px] font-bold text-sky-400 mb-1">GA4 Measurement Protocol API Secret</label>
-                <input id="cfg-ga4-secret" type="password" placeholder="GA4 MP Secret Key" class="w-full bg-zinc-900 border border-zinc-700 rounded-lg px-3 py-2 text-xs font-bold text-white" />
-              </div>
-              <div>
-                <label class="block text-[11px] font-bold text-zinc-300 mb-1">Server-Side CAPI / Webhook Endpoint URL</label>
-                <input id="cfg-capi-url" type="url" placeholder="https://your-worker.workers.dev/capi" class="w-full bg-zinc-900 border border-zinc-700 rounded-lg px-3 py-2 text-xs font-bold text-white" />
-              </div>
-              <div>
-                <label class="block text-[11px] font-bold text-zinc-300 mb-1">Meta CAPI Test Event Code (Optional)</label>
-                <input id="cfg-capi-test" type="text" placeholder="TEST12345" class="w-full bg-zinc-900 border border-zinc-700 rounded-lg px-3 py-2 text-xs font-bold text-white" />
-              </div>
-            </div>
-            <button type="button" onclick="saveSettings()" class="px-4 py-2 rounded-lg bg-blue-600 hover:bg-blue-700 text-xs font-bold text-white cursor-pointer">Save Analytics & Server Config</button>
-          </div>
-
-          <!-- Event Breakdown + Payload Inspector -->
-          <div class="grid grid-cols-1 lg:grid-cols-12 gap-4">
-            <div class="lg:col-span-5 bg-zinc-950 border border-zinc-800 rounded-xl p-4 space-y-2.5">
-              <h4 class="text-xs font-black uppercase tracking-wider text-zinc-300">Event Count Breakdown</h4>
-              <div id="ga-event-breakdown" class="space-y-2 text-xs font-bold"></div>
-            </div>
-
-            <div class="lg:col-span-7 bg-zinc-950 border border-zinc-800 rounded-xl p-4 space-y-2">
-              <div class="flex items-center justify-between gap-2">
-                <h4 class="text-xs font-black uppercase tracking-wider text-zinc-300">Server Payload Inspector (JSON)</h4>
-                <span id="ga-inspector-badge" class="text-[11px] font-bold text-emerald-400">Latest Event</span>
-              </div>
-              <pre id="ga-payload-inspector" class="bg-zinc-900 border border-zinc-800 rounded-lg p-3 text-[11px] text-emerald-300 overflow-x-auto max-h-56 font-mono"></pre>
-            </div>
-          </div>
-
-          <!-- Live Tracked Events Stream -->
-          <div class="bg-zinc-950 border border-zinc-800 rounded-xl p-4">
-            <div class="flex justify-between items-center mb-3">
-              <h3 class="text-sm font-bold text-white">Realtime Event Stream (Click to Inspect Payload)</h3>
-              <button type="button" onclick="clearEventLogs()" class="text-xs text-red-400 font-bold cursor-pointer">Clear Logs</button>
-            </div>
-            <div id="admin-tracker-logs" class="space-y-2 max-h-64 overflow-y-auto text-xs break-all"></div>
-          </div>
-        </div>
-
-        <!-- Tab 4: Telegram & Payment Settings -->
-        <div id="admin-tab-settings" class="hidden space-y-4">
-          <div class="bg-zinc-950 border border-zinc-800 rounded-xl p-4 space-y-3">
-            <h3 class="text-sm font-bold text-white">Telegram Order Alert Setup</h3>
-            <p class="text-xs text-zinc-400 font-bold bangla-bold">
-              বটে একবার <span class="text-white">/start</span> দিয়ে নিচের "Send Test Alert" বাটনে চাপ দিয়ে অ্যালার্ট যাচাই করুন।
-            </p>
-            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-              <div>
-                <label class="block text-[11px] font-bold text-zinc-400 mb-1">Telegram Bot Token</label>
-                <input id="cfg-tg-token" type="password" class="w-full bg-zinc-900 border border-zinc-700 rounded-lg px-3 py-2 text-xs font-bold text-white" />
-              </div>
-              <div>
-                <label class="block text-[11px] font-bold text-zinc-400 mb-1">Telegram Chat ID</label>
-                <input id="cfg-tg-chatid" type="text" class="w-full bg-zinc-900 border border-zinc-700 rounded-lg px-3 py-2 text-xs font-bold text-white" />
-              </div>
-            </div>
-            <div class="flex flex-wrap gap-2">
-              <button type="button" onclick="saveSettings()" class="px-4 py-2 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-xs font-bold text-white cursor-pointer">Save Settings</button>
-              <button type="button" onclick="testTelegramAlert()" class="px-4 py-2 rounded-lg bg-blue-600 hover:bg-blue-700 text-xs font-bold text-white cursor-pointer">Send Test Alert</button>
-            </div>
-          </div>
-
-          <div class="bg-zinc-950 border border-zinc-800 rounded-xl p-4 space-y-3">
-            <h3 class="text-sm font-bold text-white">bKash & Nagad Numbers</h3>
-            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
-              <div>
-                <label class="block text-[11px] font-bold text-pink-400 mb-1">bKash Number</label>
-                <input id="cfg-bkash" type="text" class="w-full bg-zinc-900 border border-zinc-700 rounded-lg px-3 py-2 text-xs font-bold text-white" />
-              </div>
-              <div>
-                <label class="block text-[11px] font-bold text-orange-400 mb-1">Nagad Number</label>
-                <input id="cfg-nagad" type="text" class="w-full bg-zinc-900 border border-zinc-700 rounded-lg px-3 py-2 text-xs font-bold text-white" />
-              </div>
-              <div>
-                <label class="block text-[11px] font-bold text-zinc-400 mb-1">Admin PIN</label>
-                <input id="cfg-pin" type="password" class="w-full bg-zinc-900 border border-zinc-700 rounded-lg px-3 py-2 text-xs font-bold text-white" />
-              </div>
-            </div>
-            <button type="button" onclick="saveSettings()" class="px-4 py-2 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-xs font-bold text-white cursor-pointer">Update Payment Numbers</button>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- ========================================================= -->
-  <!-- APPLICATION LOGIC                                         -->
-  <!-- ========================================================= -->
   <script>
-    const MAX_PRODUCTS = 5;
-    const DEFAULT_UNIT_PRICE = 999;
-    const DHAKA_FEE = 0;
-    const OUTSIDE_FEE = 0;
-    const ADMIN_ACCESS_HASH = '#admin2611';
-
-    const DEFAULT_PRODUCTS = [
-      {
-        id: 'prod-1',
-        name: 'Olive/Black Colorblock Hoodie',
-        price: 999,
-        oldPrice: 1450,
-        primary: '#556028',
-        accent: '#f4f4f5',
-        secondary: '#141417',
-        logoColor: '#ffffff',
-        badge: 'Best Seller',
-        imgUrl: 'https://i.postimg.cc/MHV3p3BZ/Tri-Color-Adidas-Hoodie-Display-(1).png',
-      },
-      {
-        id: 'prod-2',
-        name: 'Red/Black Colorblock Hoodie',
-        price: 999,
-        oldPrice: 1450,
-        primary: '#c8102e',
-        accent: '#f4f4f5',
-        secondary: '#141417',
-        logoColor: '#ffffff',
-        badge: 'Trending',
-        imgUrl: 'https://i.postimg.cc/CxFrwNL7/Adidas-Colour-Block-Hoodie-Studio-Display.png',
-      },
-      {
-        id: 'prod-3',
-        name: 'Royal Blue Colorblock Hoodie',
-        price: 999,
-        oldPrice: 1450,
-        primary: '#0033a0',
-        accent: '#f4f4f5',
-        secondary: '#141417',
-        logoColor: '#ffffff',
-        badge: 'Hot Pick',
-        imgUrl: 'https://i.postimg.cc/HnD3R0hB/Blue-White-Black-Adidas-Hoodie-Display.png',
-      },
-      {
-        id: 'prod-4',
-        name: 'Camel/Black Colorblock Hoodie',
-        price: 999,
-        oldPrice: 1450,
-        primary: '#b88c52',
-        accent: '#f4f4f5',
-        secondary: '#141417',
-        logoColor: '#ffffff',
-        badge: 'Classic',
-        imgUrl: 'https://i.postimg.cc/W4YHWkjP/Adidas-Colorblock-Hoodie-Display-(1).png',
-      },
-      {
-        id: 'prod-5',
-        name: 'White/Grey Colorblock Hoodie',
-        price: 999,
-        oldPrice: 1450,
-        primary: '#f4f4f5',
-        accent: '#52525b',
-        secondary: '#141417',
-        logoColor: '#111111',
-        badge: 'Clean Look',
-        imgUrl: 'https://i.postimg.cc/RVw2Sh14/Adidas-Colorblock-Hoodie-Display.png',
-      },
-    ];
-
-    const SIZES = [
-      { size: 'M', chest: '39"' },
-      { size: 'L', chest: '41"' },
-      { size: 'XL', chest: '43"' },
-      { size: 'XXL', chest: '45"' },
-    ];
-
-    const DEFAULT_SETTINGS = {
-      tgToken: '9112289090:AAEcGi8Zl6wbONgMvZjbBzpFA_xRp6bzi5o',
-      tgChatId: '9092823495',
-      bkashNumber: '01940080878',
-      nagadNumber: '01570200693',
-      ga4MeasurementId: '',
-      ga4ApiSecret: '',
-      capiUrl: '',
-      capiTestCode: '',
-      adminPin: '2611',
-    };
-
-    const SVG_PLUS = `<svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M12 5v14"/></svg>`;
-    const SVG_TRASH = `<svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18"/><path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"/><path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"/></svg>`;
-    const SVG_COPY = `<svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>`;
-    const SVG_CHECK = `<svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>`;
-
-    const GA_CLIENT_ID = getOrCreateClientId();
-    const GA_SESSION_ID = String(Math.floor(Date.now() / 1000));
-
-    let selectedPreviewIndex = 0;
-    let items = [{ id: 'item-1', productId: 'prod-1', size: 'L' }];
-    let deliveryArea = 'dhaka';
-    let paymentMethod = 'COD';
-    let hasInitiatedCheckout = false;
-    let draftAdminProducts = [];
-    let currentAdminTab = 'orders';
-    let selectedInspectedLogIndex = 0;
-    const fallbackCache = {};
-
-    function getOrCreateClientId() {
-      try {
-        const key = 'zayro_ga_cid';
-        const existing = localStorage.getItem(key);
-        if (existing) return existing;
-        const created = `${Math.floor(100000000 + Math.random() * 900000000)}.${Math.floor(Date.now() / 1000)}`;
-        localStorage.setItem(key, created);
-        return created;
-      } catch (e) {
-        return `100000001.${Math.floor(Date.now() / 1000)}`;
-      }
-    }
-
-    function safeJsonParse(raw, fallback) {
-      try {
-        const parsed = JSON.parse(raw);
-        return parsed ?? fallback;
-      } catch (e) {
-        return fallback;
-      }
-    }
-
-    function escapeHtml(str) {
-      return String(str ?? '')
-        .replace(/&/g, '&amp;')
-        .replace(/</g, '&lt;')
-        .replace(/>/g, '&gt;')
-        .replace(/"/g, '&quot;')
-        .replace(/'/g, '&#39;');
-    }
-
-    function sanitizeHex(val, fallback) {
-      const s = String(val || '').trim();
-      return /^#[0-9a-fA-F]{3,8}$/.test(s) ? s : fallback;
-    }
-
-    function sanitizeImageUrl(url) {
-      const u = String(url || '').trim();
-      if (!u) return '';
-      if (/^https:\/\//i.test(u)) return u;
-      if (/^data:image\/(png|jpeg|jpg|webp|gif);base64,[A-Za-z0-9+/=]+$/i.test(u)) return u;
-      return '';
-    }
-
-    function csvCell(val) {
-      const str = String(val ?? '');
-      const neutralized = /^[=+\-@\t\r]/.test(str) ? `'${str}` : str;
-      return `"${neutralized.replace(/"/g, '""')}"`;
-    }
-
-    function getProducts() {
-      const saved = localStorage.getItem('zayro_products_v6');
-      if (saved) {
-        const parsed = safeJsonParse(saved, null);
-        if (Array.isArray(parsed) && parsed.length > 0) {
-          return parsed.slice(0, MAX_PRODUCTS).map((p, idx) => ({
-            ...p,
-            price: Number(p.price) > 0 ? Number(p.price) : DEFAULT_UNIT_PRICE,
-            oldPrice: Number(p.oldPrice) > 0 ? Number(p.oldPrice) : 0,
-            primary: sanitizeHex(p.primary, '#7f1d1d'),
-            accent: sanitizeHex(p.accent, '#f4f4f5'),
-            secondary: sanitizeHex(p.secondary, '#141417'),
-            logoColor: sanitizeHex(p.logoColor, '#ffffff'),
-            imgUrl: sanitizeImageUrl(p.imgUrl),
-            id: p.id || `prod-${idx + 1}`,
-            name: String(p.name || `Product ${idx + 1}`).trim(),
-          }));
-        }
-      }
-      return DEFAULT_PRODUCTS;
-    }
-
-    function getProductById(productId) {
-      const list = getProducts();
-      return list.find(p => p.id === productId) || list[0];
-    }
-
-    function getSettings() {
-      const saved = safeJsonParse(localStorage.getItem('zayro_settings_v4'), null);
-      if (saved && typeof saved === 'object') {
-        return { ...DEFAULT_SETTINGS, ...saved, adminPin: saved.adminPin || '2611' };
-      }
-      const legacy = safeJsonParse(localStorage.getItem('zayro_settings_v3'), {});
-      return {
-        ...DEFAULT_SETTINGS,
-        ...(typeof legacy === 'object' && legacy ? legacy : {}),
-        adminPin: '2611',
-      };
-    }
-
-    function getOrders() {
-      const parsed = safeJsonParse(localStorage.getItem('zayro_orders'), []);
-      return Array.isArray(parsed) ? parsed : [];
-    }
-
-    function getEventLogs() {
-      const parsed = safeJsonParse(localStorage.getItem('zayro_events'), []);
-      return Array.isArray(parsed) ? parsed : [];
-    }
-
-    function showToast(msg) {
-      const toast = document.getElementById('cart-toast');
-      document.getElementById('cart-toast-text').textContent = msg;
-      toast.classList.remove('hidden');
-      clearTimeout(window.__toastTimer);
-      window.__toastTimer = setTimeout(() => toast.classList.add('hidden'), 1800);
-    }
-
-    function trackWhatsAppContact() {
-      trackServerAndPixelEvent('Contact', { method: 'WhatsApp' });
-    }
-
-    function copyMerchantNumber() {
-      const num = document.getElementById('mfs-merchant-number').textContent.trim();
-      const btn = document.getElementById('copy-mfs-btn');
-
-      if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(num).catch(() => {});
-      } else {
-        const tempInput = document.createElement('input');
-        tempInput.value = num;
-        document.body.appendChild(tempInput);
-        tempInput.select();
-        document.execCommand('copy');
-        document.body.removeChild(tempInput);
-      }
-
-      btn.innerHTML = `${SVG_CHECK}<span>Copied!</span>`;
-      btn.className = 'px-2.5 py-1 rounded-md bg-emerald-600 text-white text-xs font-bold flex items-center gap-1 cursor-pointer';
-
-      setTimeout(() => {
-        btn.innerHTML = `${SVG_COPY}<span>Copy</span>`;
-        btn.className = 'px-2.5 py-1 rounded-md bg-pink-600 hover:bg-pink-700 text-white text-xs font-bold flex items-center gap-1 cursor-pointer';
-      }, 2000);
-    }
-
-    function buildProductFallbackDataURI(p) {
-      const primary = sanitizeHex(p.primary, '#7f1d1d');
-      const accent = sanitizeHex(p.accent, '#f4f4f5');
-      const secondary = sanitizeHex(p.secondary, '#141417');
-      const key = `${p.id}-${p.name}-${primary}-${accent}-${secondary}`;
-      if (fallbackCache[key]) return fallbackCache[key];
-      const shortName = String(p.name || 'ZAYRO').slice(0, 24);
-      const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400"><rect width="400" height="400" fill="#271711"/><path d="M98 118 L48 258 L84 270 L118 175 Z" fill="${secondary}"/><path d="M302 118 L352 258 L316 270 L282 175 Z" fill="${secondary}"/><path d="M148 92 L98 118 L112 162 L152 135 Z" fill="${accent}"/><path d="M252 92 L302 118 L288 162 L248 135 Z" fill="${accent}"/><path d="M118 158 L282 158 L292 342 L108 342 Z" fill="${secondary}"/><path d="M148 92 L252 92 L286 158 L200 218 L114 158 Z" fill="${primary}"/><path d="M152 95 C148 45, 252 45, 248 95 C230 112, 170 112, 152 95 Z" fill="${primary}"/><text x="200" y="376" font-family="sans-serif" font-size="14" font-weight="bold" fill="#ffffffaa" text-anchor="middle">${escapeHtml(shortName)}</text></svg>`;
-      fallbackCache[key] = 'data:image/svg+xml;charset=UTF-8,' + encodeURIComponent(svg);
-      return fallbackCache[key];
-    }
-
-    function handleImgError(imgEl, productId) {
-      imgEl.onerror = null;
-      const prod = getProductById(productId);
-      imgEl.src = buildProductFallbackDataURI(prod);
-    }
-
-    function getProductVisualHTML(productOrId, sizeClass = 'w-full h-full object-contain', extraAttr = 'decoding="async"') {
-      const p = typeof productOrId === 'string' ? getProductById(productOrId) : productOrId;
-      const safeSrc = sanitizeImageUrl(p.imgUrl);
-      const src = safeSrc || buildProductFallbackDataURI(p);
-      return `<img src="${escapeHtml(src)}" ${extraAttr} onerror="handleImgError(this,'${escapeHtml(p.id)}')" alt="${escapeHtml(p.name)}" class="${sizeClass}" />`;
-    }
-
-    function mapToGA4EventName(eventName) {
-      const map = {
-        PageView: 'page_view',
-        ViewContent: 'view_item',
-        AddToCart: 'add_to_cart',
-        InitiateCheckout: 'begin_checkout',
-        Purchase: 'purchase',
-        Contact: 'contact',
-      };
-      return map[eventName] || eventName.toLowerCase();
-    }
-
-    async function trackServerAndPixelEvent(eventName, customData = {}) {
-      const eventId = `evt_${Date.now()}_${Math.random().toString(36).substring(2, 8)}`;
-      const settings = getSettings();
-
-      if (typeof window.fbq === 'function') {
-        window.fbq('track', eventName, customData, { eventID: eventId });
-      }
-
-      const ga4Payload = {
-        client_id: GA_CLIENT_ID,
-        timestamp_micros: Date.now() * 1000,
-        events: [
-          {
-            name: mapToGA4EventName(eventName),
-            params: {
-              session_id: GA_SESSION_ID,
-              event_id: eventId,
-              currency: 'BDT',
-              engagement_time_msec: 100,
-              page_location: window.location.href,
-              page_title: document.title,
-              ...customData,
-            },
-          },
-        ],
-      };
-
-      const metaCapiPayload = {
-        event_name: eventName,
-        event_time: Math.floor(Date.now() / 1000),
-        event_id: eventId,
-        action_source: 'website',
-        event_source_url: window.location.href,
-        custom_data: { currency: 'BDT', ...customData },
-        user_agent: navigator.userAgent,
-        test_event_code: settings.capiTestCode || undefined,
-      };
-
-      const serverEnvelope = {
-        transport: 'server_side_collector',
-        ga4_measurement_protocol: {
-          measurement_id: settings.ga4MeasurementId || 'NOT_CONFIGURED',
-          payload: ga4Payload,
-        },
-        meta_conversions_api: metaCapiPayload,
-      };
-
-      let serverStatus = 'Buffered (Server Collector)';
-
-      if (settings.ga4MeasurementId && settings.ga4ApiSecret) {
-        try {
-          const mpUrl = `https://www.google-analytics.com/mp/collect?measurement_id=${encodeURIComponent(settings.ga4MeasurementId)}&api_secret=${encodeURIComponent(settings.ga4ApiSecret)}`;
-          const res = await fetch(mpUrl, {
-            method: 'POST',
-            body: JSON.stringify(ga4Payload),
-          });
-          serverStatus = res.ok ? 'Sent to GA4 MP' : `GA4 HTTP ${res.status}`;
-        } catch (err) {
-          serverStatus = 'GA4 MP Error';
-        }
-      }
-
-      if (settings.capiUrl && /^https:\/\//i.test(settings.capiUrl)) {
-        try {
-          const res = await fetch(settings.capiUrl, {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify(serverEnvelope),
-          });
-          serverStatus = res.ok ? `${serverStatus} + CAPI 200` : `${serverStatus} + CAPI ${res.status}`;
-        } catch (err) {
-          serverStatus = `${serverStatus} + CAPI Err`;
-        }
-      }
-
-      const logs = getEventLogs();
-      logs.unshift({
-        id: eventId,
-        eventName,
-        ga4Name: mapToGA4EventName(eventName),
-        data: customData,
-        serverPayload: serverEnvelope,
-        status: serverStatus,
-        time: new Date().toLocaleString(),
-      });
-      localStorage.setItem('zayro_events', JSON.stringify(logs.slice(0, 120)));
-      selectedInspectedLogIndex = 0;
-
-      if (!document.getElementById('admin-modal').classList.contains('hidden') && currentAdminTab === 'tracker') {
-        renderTrackerDashboard();
-      }
-    }
-
-    function renderProductCatalog() {
-      const products = getProducts();
-      if (selectedPreviewIndex >= products.length) selectedPreviewIndex = 0;
-
-      const swatchContainer = document.getElementById('swatch-container');
-      const guideList = document.getElementById('color-guide-list');
-      const grid = document.getElementById('products-grid');
-      document.getElementById('catalog-count-label').textContent = `${products.length}টি`;
-
-      swatchContainer.innerHTML = products.map((p, i) => `
-        <button
-          type="button"
-          onclick="selectPreviewProduct(${i})"
-          class="flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-[11px] sm:text-xs font-bold border cursor-pointer ${i === selectedPreviewIndex ? 'border-red-500 bg-zinc-800 text-white' : 'border-zinc-800 bg-zinc-950 text-zinc-400 hover:border-zinc-700'}"
-        >
-          <span class="w-3.5 h-3.5 rounded-full border border-white/30 shrink-0" style="background: linear-gradient(135deg, ${p.primary} 38%, ${p.accent} 38% 64%, ${p.secondary} 64%);"></span>
-          ${escapeHtml(p.name)}
-        </button>
-      `).join('');
-
-      grid.innerHTML = products.map((p, i) => `
-        <div class="bg-zinc-900 border ${i === selectedPreviewIndex ? 'border-red-500/80' : 'border-zinc-800'} rounded-xl p-2.5 sm:p-3 flex flex-col justify-between gap-2.5">
-          <div>
-            <div onclick="selectPreviewProduct(${i})" class="aspect-square w-full rounded-lg bg-zinc-950 border border-zinc-800 overflow-hidden relative cursor-pointer mb-2">
-              ${getProductVisualHTML(p, 'w-full h-full object-cover')}
-              <span class="absolute top-1.5 left-1.5 text-[10px] font-bold px-2 py-0.5 rounded-full bg-red-600 text-white">
-                ${escapeHtml(p.badge || 'New')}
-              </span>
-            </div>
-            <h3 onclick="selectPreviewProduct(${i})" class="text-xs sm:text-sm font-bold text-white leading-snug line-clamp-2 cursor-pointer">${escapeHtml(p.name)}</h3>
-            <div class="flex items-baseline gap-1.5 mt-1">
-              <span class="text-sm sm:text-base font-black text-red-400">৳${Number(p.price)}</span>
-              ${p.oldPrice ? `<span class="text-[11px] line-through text-zinc-500 font-bold">৳${Number(p.oldPrice)}</span>` : ''}
-            </div>
-          </div>
-
-          <div class="space-y-1.5">
-            <button
-              type="button"
-              onclick="addProductToCart('${escapeHtml(p.id)}', false)"
-              class="w-full py-2 px-2 rounded-lg bg-zinc-800 hover:bg-zinc-700 text-white text-[11px] sm:text-xs font-bold flex items-center justify-center gap-1 cursor-pointer bangla-bold"
-            >
-              ${SVG_PLUS}
-              কার্টে যোগ করুন
-            </button>
-            <button
-              type="button"
-              onclick="addProductToCart('${escapeHtml(p.id)}', true)"
-              class="w-full py-2 px-2 rounded-lg bg-red-600 hover:bg-red-700 text-white text-[11px] sm:text-xs font-bold flex items-center justify-center gap-1 cursor-pointer bangla-bold"
-            >
-              অর্ডার করুন
-            </button>
-          </div>
-        </div>
-      `).join('');
-
-      guideList.innerHTML = products.map((p, i) => `
-        <button
-          type="button"
-          onclick="selectPreviewProduct(${i})"
-          class="flex items-center justify-between gap-2 bg-zinc-950 hover:border-red-500/60 border border-zinc-800 px-3 py-2 rounded-lg text-left cursor-pointer"
-        >
-          <div class="flex items-center gap-2.5 min-w-0">
-            <div class="w-11 h-11 rounded-md overflow-hidden bg-zinc-900 shrink-0">${getProductVisualHTML(p, 'w-full h-full object-cover')}</div>
-            <span class="text-xs sm:text-sm font-bold text-zinc-200 truncate">${escapeHtml(p.name)}</span>
-          </div>
-          <span class="text-xs font-black text-red-400 shrink-0">৳${Number(p.price)}</span>
-        </button>
-      `).join('');
-
-      updateHeroPreviewImage();
-    }
-
-    function updateHeroPreviewImage() {
-      const products = getProducts();
-      const p = products[selectedPreviewIndex] || products[0];
-      const imgEl = document.getElementById('hero-preview-img');
-      const nextSrc = sanitizeImageUrl(p.imgUrl) || buildProductFallbackDataURI(p);
-      if (imgEl.getAttribute('src') !== nextSrc) {
-        imgEl.setAttribute('src', nextSrc);
-      }
-      imgEl.alt = p.name;
-      document.getElementById('hero-preview-tag').textContent = `350+ GSM • ${p.name}`;
-      document.getElementById('hero-product-title').innerHTML = `${escapeHtml(p.name)} <span class="text-red-500 block sm:inline">- 350+ GSM!</span>`;
-      document.getElementById('hero-price').textContent = `৳${Number(p.price)}`;
-      document.getElementById('hero-old-price').textContent = p.oldPrice ? `৳${Number(p.oldPrice)}` : '';
-      document.getElementById('preview-color-name').textContent = p.name;
-      document.getElementById('preview-badge').textContent = p.badge || 'Best Seller';
-      document.getElementById('hero-order-btn-text').textContent = `অর্ডার করুন (Order Now) — ৳${Number(p.price)}`;
-    }
-
-    function selectPreviewProduct(index) {
-      selectedPreviewIndex = index;
-      const products = getProducts();
-      const p = products[index];
-
-      updateHeroPreviewImage();
-
-      const swatches = document.querySelectorAll('#swatch-container button');
-      swatches.forEach((btn, i) => {
-        btn.className = `flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-[11px] sm:text-xs font-bold border cursor-pointer ${
-          i === selectedPreviewIndex ? 'border-red-500 bg-zinc-800 text-white' : 'border-zinc-800 bg-zinc-950 text-zinc-400 hover:border-zinc-700'
-        }`;
-      });
-
-      const cards = document.querySelectorAll('#products-grid > div');
-      cards.forEach((card, i) => {
-        card.className = `bg-zinc-900 border ${i === selectedPreviewIndex ? 'border-red-500/80' : 'border-zinc-800'} rounded-xl p-2.5 sm:p-3 flex flex-col justify-between gap-2.5`;
-      });
-
-      trackServerAndPixelEvent('ViewContent', { content_name: p.name, value: Number(p.price), currency: 'BDT' });
-    }
-
-    function orderSelectedPreviewProduct() {
-      const products = getProducts();
-      const p = products[selectedPreviewIndex] || products[0];
-      items.push({ id: `item-${Date.now()}-${Math.random().toString(36).slice(2, 5)}`, productId: p.id, size: 'L' });
-      renderItems();
-      trackServerAndPixelEvent('AddToCart', {
-        content_name: p.name,
-        num_items: items.length,
-        value: calculatePricing().subtotal,
-        currency: 'BDT',
-      });
-      scrollToCheckout();
-    }
-
-    function addProductToCart(productId, goCheckout) {
-      const p = getProductById(productId);
-      items.push({ id: `item-${Date.now()}-${Math.random().toString(36).slice(2, 5)}`, productId: p.id, size: 'L' });
-      renderItems();
-      trackServerAndPixelEvent('AddToCart', {
-        content_name: p.name,
-        num_items: items.length,
-        value: calculatePricing().subtotal,
-        currency: 'BDT',
-      });
-      if (goCheckout) {
-        scrollToCheckout();
-      } else {
-        showToast(`${p.name} কার্টে যোগ হয়েছে!`);
-      }
-    }
-
-    function renderItems() {
-      const products = getProducts();
-      const container = document.getElementById('items-container');
-
-      items = items.map(it => {
-        const exists = products.some(p => p.id === it.productId);
-        return exists ? it : { ...it, productId: products[0].id };
-      });
-
-      if (items.length === 0) {
-        container.innerHTML = `
-          <div class="bg-zinc-950 border border-zinc-800 rounded-xl p-5 text-center space-y-2">
-            <p class="text-sm font-bold text-zinc-300 bangla-bold">আপনার কার্ট বর্তমানে খালি।</p>
-            <p class="text-xs text-zinc-400 font-bold bangla-bold">নিচের "+ Add another product" অথবা প্রোডাক্ট কার্ড থেকে কার্টে যোগ করুন।</p>
-          </div>
-        `;
-      } else {
-        container.innerHTML = items.map((item, idx) => {
-          const prod = getProductById(item.productId);
-          return `
-          <div class="bg-zinc-950 border border-zinc-800 rounded-xl p-3 sm:p-4 flex items-center gap-3 min-w-0">
-            <div class="w-16 h-16 sm:w-20 sm:h-20 rounded-xl bg-zinc-900 border border-zinc-800 overflow-hidden flex items-center justify-center shrink-0">
-              ${getProductVisualHTML(prod, 'w-full h-full object-cover')}
-            </div>
-
-            <div class="flex-1 min-w-0 space-y-2">
-              <div class="flex items-center justify-between gap-2">
-                <span class="text-[11px] sm:text-xs font-bold uppercase tracking-wider text-red-400 bg-red-500/10 border border-red-500/20 px-2 py-0.5 rounded-md truncate">
-                  Item ${idx + 1} — ৳${Number(prod.price)}
-                </span>
-                <button type="button" onclick="removeItem('${escapeHtml(item.id)}')" class="text-zinc-400 hover:text-red-500 flex items-center gap-1 text-xs font-bold cursor-pointer shrink-0">
-                  ${SVG_TRASH} Remove
-                </button>
-              </div>
-
-              <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
-                <div class="min-w-0">
-                  <label class="block text-[11px] font-bold text-zinc-400 mb-1">Product</label>
-                  <select onchange="updateItem('${escapeHtml(item.id)}', 'productId', this.value)" class="w-full bg-zinc-900 border border-zinc-700 rounded-lg px-2 py-2 text-xs sm:text-sm font-bold text-white focus:outline-none focus:border-red-500">
-                    ${products.map(p => `<option value="${escapeHtml(p.id)}" ${item.productId === p.id ? 'selected' : ''}>${escapeHtml(p.name)} (৳${Number(p.price)})</option>`).join('')}
-                  </select>
-                </div>
-                <div class="min-w-0">
-                  <label class="block text-[11px] font-bold text-zinc-400 mb-1">Size</label>
-                  <select onchange="updateItem('${escapeHtml(item.id)}', 'size', this.value)" class="w-full bg-zinc-900 border border-zinc-700 rounded-lg px-2 py-2 text-xs sm:text-sm font-bold text-white focus:outline-none focus:border-red-500">
-                    ${SIZES.map(s => `<option value="${s.size}" ${item.size === s.size ? 'selected' : ''}>${s.size} (${s.chest})</option>`).join('')}
-                  </select>
-                </div>
-              </div>
-            </div>
-          </div>
-        `;
-        }).join('');
-      }
-
-      document.getElementById('item-count-badge').textContent = `${items.length} ${items.length === 1 ? 'Item' : 'Items'} Selected`;
-      document.getElementById('header-cart-count').textContent = items.length;
-      updateTotals();
-    }
-
-    function addItem() {
-      const products = getProducts();
-      const nextProd = products[items.length % products.length] || products[selectedPreviewIndex] || products[0];
-      items.push({ id: `item-${Date.now()}-${Math.random().toString(36).slice(2, 5)}`, productId: nextProd.id, size: 'L' });
-      renderItems();
-      trackServerAndPixelEvent('AddToCart', {
-        content_name: nextProd.name,
-        num_items: items.length,
-        value: calculatePricing().subtotal,
-        currency: 'BDT',
-      });
-    }
-
-    function removeItem(id) {
-      items = items.filter(i => i.id !== id);
-      renderItems();
-    }
-
-    function updateItem(id, field, value) {
-      items = items.map(i => i.id === id ? { ...i, [field]: value } : i);
-      if (field === 'productId') {
-        renderItems();
-      }
-    }
-
-    function setDeliveryArea(area) {
-      deliveryArea = area;
-      updateTotals();
-    }
-
-    function setPaymentMethod(method) {
-      paymentMethod = method;
-      const settings = getSettings();
-
-      ['cod', 'bkash', 'nagad'].forEach(key => {
-        const el = document.getElementById(`pay-card-${key}`);
-        el.className = 'flex items-center gap-2.5 p-3.5 rounded-xl border border-zinc-800 bg-zinc-950 cursor-pointer';
-      });
-
-      const activeKey = method.toLowerCase();
-      document.getElementById(`pay-card-${activeKey}`).className =
-        'flex items-center gap-2.5 p-3.5 rounded-xl border border-red-500 bg-red-600/10 cursor-pointer';
-
-      const mfsBox = document.getElementById('mfs-box');
-      if (method === 'bKash' || method === 'Nagad') {
-        mfsBox.classList.remove('hidden');
-        const num = method === 'bKash' ? settings.bkashNumber : settings.nagadNumber;
-        document.getElementById('mfs-label-name').textContent = method;
-        document.getElementById('mfs-merchant-number').textContent = num;
-        document.getElementById('mfs-instruction').textContent =
-          `নিচের নম্বরে আপনার মোট বিল Send Money করে নিচে আপনার নম্বর এবং TrxID দিন:`;
-      } else {
-        mfsBox.classList.add('hidden');
-      }
-      updateTotals();
-    }
-
-    function calculatePricing() {
-      const subtotal = items.reduce((sum, item) => {
-        const prod = getProductById(item.productId);
-        return sum + Number(prod.price || 0);
-      }, 0);
-      const baseFee = deliveryArea === 'dhaka' ? DHAKA_FEE : OUTSIDE_FEE;
-      const isFree = true;
-      const delivery = 0;
-      return { subtotal, baseFee, isFree, delivery, grandTotal: subtotal };
-    }
+    // === CONFIG (Replace with your real Telegram details) ===
+    const TELEGRAM_BOT_TOKEN = "YOUR_TELEGRAM_BOT_TOKEN";
+    const TELEGRAM_CHAT_ID = "YOUR_TELEGRAM_CHAT_ID";
+    const ADMIN_PIN = "2611";
+    const UNIT_PRICE = 999;
+
+    let selectedColor = "Red/Black";
+    let selectedSize = "L";
+
+    const mainImg = document.getElementById("mainImg");
+    const qtyEl = document.getElementById("qty");
+    const zoneEl = document.getElementById("zone");
 
     function updateTotals() {
-      const { subtotal, grandTotal } = calculatePricing();
-
-      document.getElementById('summary-subtotal-label').textContent = `Subtotal (${items.length} ${items.length === 1 ? 'Item' : 'Items'})`;
-      document.getElementById('summary-subtotal').textContent = `৳${subtotal}`;
-
-      const delEl = document.getElementById('summary-delivery');
-      const freeBanner = document.getElementById('free-delivery-banner');
-      const origFee = deliveryArea === 'dhaka' ? 70 : 120;
-
-      delEl.innerHTML = `<span class="line-through text-zinc-500 mr-2">৳${origFee}</span><span class="font-bold text-emerald-400">FREE (৳0)</span>`;
-      freeBanner.classList.remove('hidden');
-
-      document.getElementById('summary-total').textContent = `৳${grandTotal}`;
-      const payLabel = paymentMethod === 'COD' ? 'Cash on Delivery' : paymentMethod;
-      document.getElementById('submit-btn-text').textContent = `অর্ডার কনফার্ম করুন (${payLabel}) — ৳${grandTotal}`;
+      const qty = parseInt(qtyEl.value, 10);
+      const del = parseInt(zoneEl.value, 10);
+      const sub = qty * UNIT_PRICE;
+      const tot = sub + del;
+      document.getElementById("subText").textContent = "৳" + sub.toLocaleString();
+      document.getElementById("delText").textContent = "৳" + del;
+      document.getElementById("totText").textContent = "৳" + tot.toLocaleString();
     }
 
-    function scrollToCheckout() {
-      document.getElementById('checkout-section').scrollIntoView({ behavior: 'smooth' });
-      if (!hasInitiatedCheckout && items.length > 0) {
-        hasInitiatedCheckout = true;
-        const { grandTotal } = calculatePricing();
-        trackServerAndPixelEvent('InitiateCheckout', {
-          num_items: items.length,
-          value: grandTotal,
-          currency: 'BDT',
-        });
-      }
+    qtyEl.addEventListener("change", updateTotals);
+    zoneEl.addEventListener("change", updateTotals);
+
+    function selectColor(color, imgSrc, thumbEl) {
+      selectedColor = color;
+      mainImg.src = imgSrc;
+      document.querySelectorAll(".thumb").forEach(t => t.classList.remove("active"));
+      if (thumbEl) thumbEl.classList.add("active");
+      document.querySelectorAll("#colorOptions .opt-btn").forEach(b => {
+        b.classList.toggle("active", b.dataset.val === color);
+      });
     }
 
-    async function sendTelegramOrderAlert(order) {
-      const settings = getSettings();
-      if (!settings.tgToken || !settings.tgChatId) return;
+    document.querySelectorAll("#colorOptions .opt-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        selectedColor = btn.dataset.val;
+        document.querySelectorAll("#colorOptions .opt-btn").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+      });
+    });
 
-      const itemsText = order.items
-        .map((it, idx) => `  ${idx + 1}. ${it.name} | Size: ${it.size} | ৳${it.price}`)
-        .join('\n');
+    document.querySelectorAll("#sizeOptions .opt-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        selectedSize = btn.dataset.val;
+        document.querySelectorAll("#sizeOptions .opt-btn").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+      });
+    });
 
-      const paymentText =
-        order.paymentMethod === 'COD'
-          ? 'Cash on Delivery'
-          : `${order.paymentMethod} (From: ${order.mfsSender}, TrxID: ${order.mfsTrxId})`;
-
-      const message =
-        `🔥 *NEW ZAYRO ORDER (350+ GSM)!* 🔥\n` +
-        `🆔 *Order ID:* ${order.orderId}\n` +
-        `👤 *Name:* ${order.name}\n` +
-        `📞 *Phone:* ${order.phone}\n` +
-        `📍 *Address:* ${order.address}\n` +
-        `🚚 *Delivery:* FREE (${order.deliveryArea === 'dhaka' ? 'Inside Dhaka' : 'Outside Dhaka'})\n\n` +
-        `🧥 *Items (${order.items.length} pcs):*\n${itemsText}\n\n` +
-        `💳 *Payment:* ${paymentText}\n` +
-        `💰 *Total Bill:* ৳${order.grandTotal}\n` +
-        `⏰ *Time:* ${order.createdAt}`;
-
-      try {
-        await fetch(`https://api.telegram.org/bot${encodeURIComponent(settings.tgToken)}/sendMessage`, {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({
-            chat_id: settings.tgChatId,
-            text: message,
-            parse_mode: 'Markdown',
-          }),
-        });
-      } catch (err) {
-        console.error('Telegram send failed:', err);
-      }
-    }
-
-    document.getElementById('checkout-form').addEventListener('submit', async function (e) {
+    // Submit Order
+    document.getElementById("orderForm").addEventListener("submit", async (e) => {
       e.preventDefault();
-      const errBox = document.getElementById('form-error');
-      errBox.classList.add('hidden');
+      const btn = document.getElementById("submitBtn");
+      const msg = document.getElementById("statusMsg");
+      btn.disabled = true;
+      btn.textContent = "Submitting...";
+      msg.className = "status-msg";
 
-      if (items.length === 0) {
-        errBox.textContent = 'দয়া করে কার্টে অন্তত ১টি প্রোডাক্ট যোগ করুন।';
-        errBox.classList.remove('hidden');
-        return;
-      }
+      const orderId = "ORD-" + Math.floor(1000 + Math.random() * 9000);
+      const qty = parseInt(qtyEl.value, 10);
+      const del = parseInt(zoneEl.value, 10);
+      const total = qty * UNIT_PRICE + del;
 
-      const name = document.getElementById('cust-name').value.trim();
-      const phone = document.getElementById('cust-phone').value.trim();
-      const address = document.getElementById('cust-address').value.trim();
-      const mfsSender = document.getElementById('mfs-sender').value.trim();
-      const mfsTrxId = document.getElementById('mfs-trxid').value.trim();
-
-      const bdPhoneRegex = /^(?:\+?88)?01[3-9]\d{8}$/;
-      if (!name) {
-        errBox.textContent = 'দয়া করে আপনার সম্পূর্ণ নাম লিখুন।';
-        errBox.classList.remove('hidden');
-        return;
-      }
-      if (!bdPhoneRegex.test(phone.replace(/[\s-]/g, ''))) {
-        errBox.textContent = 'দয়া করে সঠিক ১১ ডিজিটের মোবাইল নম্বর দিন (যেমন: 017XXXXXXXX)।';
-        errBox.classList.remove('hidden');
-        return;
-      }
-      if (address.length < 6) {
-        errBox.textContent = 'দয়া করে আপনার সম্পূর্ণ ডেলিভারি ঠিকানা লিখুন।';
-        errBox.classList.remove('hidden');
-        return;
-      }
-
-      if (paymentMethod !== 'COD') {
-        if (!bdPhoneRegex.test(mfsSender.replace(/[\s-]/g, '')) || mfsTrxId.length < 4) {
-          errBox.textContent = `দয়া করে ${paymentMethod} প্রেরকের নম্বর এবং সঠিক Transaction ID দিন।`;
-          errBox.classList.remove('hidden');
-          return;
-        }
-      }
-
-      const { subtotal, isFree, delivery, grandTotal } = calculatePricing();
-      const orderId = `ORD-${Math.floor(1000 + Math.random() * 9000)}`;
-
-      const snapshotItems = items.map(it => {
-        const prod = getProductById(it.productId);
-        return {
-          productId: prod.id,
-          name: prod.name,
-          price: Number(prod.price),
-          size: it.size,
-          imgUrl: sanitizeImageUrl(prod.imgUrl),
-          primary: prod.primary,
-          accent: prod.accent,
-          secondary: prod.secondary,
-          logoColor: prod.logoColor,
-        };
-      });
-
-      const newOrder = {
-        orderId,
-        name,
-        phone,
-        address,
-        deliveryArea,
-        paymentMethod,
-        mfsSender,
-        mfsTrxId,
-        items: snapshotItems,
-        subtotal,
-        delivery,
-        isFree,
-        grandTotal,
-        status: 'Pending',
-        createdAt: new Date().toLocaleString(),
+      const order = {
+        id: orderId,
+        name: document.getElementById("name").value.trim(),
+        phone: document.getElementById("phone").value.trim(),
+        address: document.getElementById("address").value.trim(),
+        color: selectedColor,
+        size: selectedSize,
+        qty,
+        total,
+        zone: del === 70 ? "Inside Dhaka" : "Outside Dhaka",
+        time: new Date().toLocaleString()
       };
 
-      const orders = getOrders();
-      orders.unshift(newOrder);
-      localStorage.setItem('zayro_orders', JSON.stringify(orders));
+      // Save locally for Admin Panel
+      const saved = JSON.parse(localStorage.getItem("zayro_orders") || "[]");
+      saved.unshift(order);
+      localStorage.setItem("zayro_orders", JSON.stringify(saved));
 
-      trackServerAndPixelEvent('Purchase', {
-        value: grandTotal,
-        currency: 'BDT',
-        order_id: orderId,
-        num_items: snapshotItems.length,
-        content_type: 'product',
-      });
+      // Send to Telegram
+      const text = `🛒 New ZAYRO Order (${order.id})\n👤 Name: ${order.name}\n📞 Phone: ${order.phone}\n📍 Address: ${order.address}\n🚚 Area: ${order.zone}\n🧥 Item: ${order.color} | Size: ${order.size} | Qty: ${order.qty}\n💰 Total COD: ৳${order.total}`;
 
-      await sendTelegramOrderAlert(newOrder);
-      showThankYouScreen(newOrder);
-    });
-
-    function showThankYouScreen(order) {
-      document.getElementById('landing-screen').classList.add('hidden');
-      document.getElementById('thankyou-screen').classList.remove('hidden');
-      window.scrollTo(0, 0);
-
-      document.getElementById('ty-order-id').textContent = order.orderId;
-      document.getElementById('ty-cust-name').textContent = order.name;
-      document.getElementById('ty-payment-badge').textContent =
-        order.paymentMethod === 'COD' ? 'Cash on Delivery' : `${order.paymentMethod} (Trx: ${order.mfsTrxId})`;
-
-      document.getElementById('ty-items-list').innerHTML = order.items.map((it, idx) => `
-        <div class="flex items-center justify-between text-xs sm:text-sm bg-zinc-900/80 px-3 py-2 rounded-lg border border-zinc-800 gap-2.5">
-          <div class="flex items-center gap-2.5 min-w-0">
-            <div class="w-11 h-11 rounded-lg bg-zinc-950 border border-zinc-800 overflow-hidden shrink-0">
-              ${getProductVisualHTML(it, 'w-full h-full object-cover')}
-            </div>
-            <div class="min-w-0">
-              <span class="font-bold text-white block truncate">#${idx + 1} ${escapeHtml(it.name)}</span>
-              <p class="text-[11px] sm:text-xs text-zinc-400 font-bold">Size: ${escapeHtml(it.size)}</p>
-            </div>
-          </div>
-          <span class="font-bold text-zinc-200 shrink-0">৳${Number(it.price)}</span>
-        </div>
-      `).join('');
-
-      document.getElementById('ty-subtotal').textContent = `৳${order.subtotal}`;
-      document.getElementById('ty-delivery').innerHTML = '<span class="text-emerald-400">FREE (৳0)</span>';
-      document.getElementById('ty-total').textContent = `৳${order.grandTotal}`;
-
-      document.getElementById('ty-customer-meta').innerHTML = `
-        <p><strong class="text-zinc-400">Phone:</strong> ${escapeHtml(order.phone)}</p>
-        <p><strong class="text-zinc-400">Address:</strong> ${escapeHtml(order.address)}</p>
-      `;
-    }
-
-    // --- Hidden Admin Panel Trigger & Logic (PIN: 2611) ---
-    function openAdminModal() {
-      document.getElementById('admin-modal').classList.remove('hidden');
-      const isUnlocked = !document.getElementById('admin-dashboard-view').classList.contains('hidden');
-      if (!isUnlocked) {
-        setTimeout(() => {
-          const pinInput = document.getElementById('admin-pin-input');
-          if (pinInput) pinInput.focus();
-        }, 30);
-      }
-    }
-
-    function closeAdminModal() {
-      document.getElementById('admin-modal').classList.add('hidden');
-      if (window.location.hash === ADMIN_ACCESS_HASH) {
-        history.replaceState(null, '', window.location.pathname + window.location.search);
-      }
-    }
-
-    function checkSecretAdminHash() {
-      if (window.location.hash === ADMIN_ACCESS_HASH) {
-        openAdminModal();
-      }
-    }
-
-    window.addEventListener('hashchange', checkSecretAdminHash);
-
-    document.addEventListener('keydown', function (e) {
-      if ((e.ctrlKey || e.altKey) && e.shiftKey && (e.key === 'A' || e.key === 'a')) {
-        e.preventDefault();
-        openAdminModal();
-      }
-    });
-
-    document.getElementById('admin-pin-input').addEventListener('keydown', function (e) {
-      if (e.key === 'Enter') {
-        e.preventDefault();
-        loginAdmin();
-      }
-    });
-
-    function loginAdmin() {
-      const pin = document.getElementById('admin-pin-input').value.trim();
-      const settings = getSettings();
-      if (pin === (settings.adminPin || '2611')) {
-        document.getElementById('admin-login-view').classList.add('hidden');
-        document.getElementById('admin-dashboard-view').classList.remove('hidden');
-        document.getElementById('admin-pin-error').classList.add('hidden');
-        draftAdminProducts = JSON.parse(JSON.stringify(getProducts()));
-        loadAdminDashboard();
-      } else {
-        document.getElementById('admin-pin-error').classList.remove('hidden');
-      }
-    }
-
-    function switchAdminTab(tab) {
-      currentAdminTab = tab;
-      ['orders', 'products', 'tracker', 'settings'].forEach(t => {
-        document.getElementById(`admin-tab-${t}`).classList.add('hidden');
-        document.getElementById(`tab-btn-${t}`).className =
-          'px-3 sm:px-4 py-2 rounded-lg bg-zinc-800 text-zinc-300 text-xs font-bold cursor-pointer';
-      });
-      document.getElementById(`admin-tab-${tab}`).classList.remove('hidden');
-      document.getElementById(`tab-btn-${tab}`).className =
-        'px-3 sm:px-4 py-2 rounded-lg bg-red-600 text-white text-xs font-bold cursor-pointer';
-      loadAdminDashboard();
-    }
-
-    function renderTrackerDashboard() {
-      const events = getEventLogs();
-      const settings = getSettings();
-
-      document.getElementById('ga-session-id').textContent = GA_SESSION_ID;
-      document.getElementById('cfg-ga4-id').value = settings.ga4MeasurementId || '';
-      document.getElementById('cfg-ga4-secret').value = settings.ga4ApiSecret || '';
-      document.getElementById('cfg-capi-url').value = settings.capiUrl || '';
-      document.getElementById('cfg-capi-test').value = settings.capiTestCode || '';
-
-      const counts = { PageView: 0, ViewContent: 0, AddToCart: 0, InitiateCheckout: 0, Purchase: 0, Contact: 0 };
-      let purchaseRev = 0;
-
-      events.forEach(ev => {
-        const name = ev.eventName;
-        counts[name] = (counts[name] || 0) + 1;
-        if (name === 'Purchase' && ev.data && Number(ev.data.value) > 0) {
-          purchaseRev += Number(ev.data.value);
-        }
-      });
-
-      document.getElementById('ga-kpi-pageview').textContent = counts.PageView || 0;
-      document.getElementById('ga-kpi-atc').textContent = counts.AddToCart || 0;
-      document.getElementById('ga-kpi-ic').textContent = counts.InitiateCheckout || 0;
-      document.getElementById('ga-kpi-purchase').textContent = counts.Purchase || 0;
-      document.getElementById('ga-kpi-rev').textContent = `৳${purchaseRev}`;
-
-      const totalEv = Math.max(events.length, 1);
-      const breakdownRows = [
-        { label: 'page_view (PageView)', count: counts.PageView || 0, color: 'bg-sky-500' },
-        { label: 'view_item (ViewContent)', count: counts.ViewContent || 0, color: 'bg-indigo-500' },
-        { label: 'add_to_cart (AddToCart)', count: counts.AddToCart || 0, color: 'bg-amber-500' },
-        { label: 'begin_checkout (InitiateCheckout)', count: counts.InitiateCheckout || 0, color: 'bg-purple-500' },
-        { label: 'purchase (Purchase)', count: counts.Purchase || 0, color: 'bg-emerald-500' },
-      ];
-
-      document.getElementById('ga-event-breakdown').innerHTML = breakdownRows.map(r => {
-        const pct = Math.min(100, Math.round((r.count / totalEv) * 100));
-        return `
-          <div class="space-y-1">
-            <div class="flex justify-between text-zinc-300">
-              <span>${escapeHtml(r.label)}</span>
-              <span class="text-white">${r.count} (${pct}%)</span>
-            </div>
-            <div class="w-full h-2 rounded-full bg-zinc-900 overflow-hidden">
-              <div class="${r.color} h-full" style="width:${pct}%"></div>
-            </div>
-          </div>
-        `;
-      }).join('');
-
-      if (selectedInspectedLogIndex >= events.length) selectedInspectedLogIndex = 0;
-      const inspected = events[selectedInspectedLogIndex];
-      document.getElementById('ga-inspector-badge').textContent = inspected ? `${inspected.ga4Name || inspected.eventName} • ${inspected.id}` : 'No Event';
-      document.getElementById('ga-payload-inspector').textContent = inspected
-        ? JSON.stringify(inspected.serverPayload || inspected, null, 2)
-        : '// No tracked server payloads yet';
-
-      const logsBox = document.getElementById('admin-tracker-logs');
-      logsBox.innerHTML = events.map((ev, idx) => `
-        <div onclick="inspectEventLog(${idx})" class="bg-zinc-900 hover:bg-zinc-800/80 border ${idx === selectedInspectedLogIndex ? 'border-sky-500' : 'border-zinc-800'} rounded-lg p-2.5 flex flex-wrap justify-between gap-2 cursor-pointer">
-          <div class="min-w-0">
-            <span class="font-black text-sky-400">${escapeHtml(ev.ga4Name || ev.eventName.toLowerCase())}</span>
-            <span class="text-xs font-bold text-zinc-400 ml-1.5">[${escapeHtml(ev.eventName)}]</span>
-            <span class="text-zinc-500 ml-2">${escapeHtml(ev.id)}</span>
-            <p class="text-zinc-300 mt-0.5">${escapeHtml(JSON.stringify(ev.data))}</p>
-          </div>
-          <div class="text-right shrink-0">
-            <span class="text-emerald-400 font-bold">${escapeHtml(ev.status)}</span>
-            <p class="text-zinc-500">${escapeHtml(ev.time)}</p>
-          </div>
-        </div>
-      `).join('');
-    }
-
-    function inspectEventLog(idx) {
-      selectedInspectedLogIndex = idx;
-      renderTrackerDashboard();
-    }
-
-    function sendTestServerEvent() {
-      trackServerAndPixelEvent('ViewContent', {
-        content_name: 'Server Diagnostics Test Event',
-        value: DEFAULT_UNIT_PRICE,
-        currency: 'BDT',
-        source: 'admin_console',
-      });
-    }
-
-    function loadAdminDashboard() {
-      const orders = getOrders();
-      const events = getEventLogs();
-      const settings = getSettings();
-      const products = getProducts();
-
-      document.getElementById('stat-orders').textContent = orders.length;
-      const rev = orders.reduce((acc, o) => acc + (Number(o.grandTotal) || 0), 0);
-      document.getElementById('stat-revenue').textContent = `৳${rev}`;
-      document.getElementById('stat-products').textContent = `${products.length} / ${MAX_PRODUCTS}`;
-      document.getElementById('stat-events').textContent = events.length;
-
-      if (currentAdminTab === 'orders') {
-        const ordersList = document.getElementById('admin-orders-list');
-        if (orders.length === 0) {
-          ordersList.innerHTML = '<p class="text-xs text-zinc-500 font-bold text-center py-6">এখনো কোনো অর্ডার আসেনি।</p>';
-        } else {
-          ordersList.innerHTML = orders.map((o, idx) => `
-            <div class="bg-zinc-950 border border-zinc-800 rounded-xl p-3.5 text-xs space-y-1.5 break-words">
-              <div class="flex flex-wrap justify-between items-center gap-2">
-                <span class="font-black text-white text-sm">${escapeHtml(o.orderId)} — ${escapeHtml(o.name)} (${escapeHtml(o.phone)})</span>
-                <div class="flex items-center gap-2">
-                  <select onchange="updateOrderStatus(${idx}, this.value)" class="bg-zinc-900 border border-zinc-700 rounded px-2 py-1 font-bold text-white">
-                    ${['Pending', 'Confirmed', 'Shipped', 'Delivered', 'Cancelled'].map(st => `<option value="${st}" ${o.status === st ? 'selected' : ''}>${st}</option>`).join('')}
-                  </select>
-                  <button onclick="deleteOrder(${idx})" class="text-red-400 font-bold cursor-pointer">Delete</button>
-                </div>
-              </div>
-              <p class="text-zinc-400 font-bold">📍 ${escapeHtml(o.address)} (${escapeHtml(o.deliveryArea)})</p>
-              <p class="text-zinc-300 font-bold">🧥 ${(o.items || []).map(i => `${escapeHtml(i.name || i.color)} [${escapeHtml(i.size)}]`).join(', ')}</p>
-              <p class="text-emerald-400 font-bold">💰 ৳${Number(o.grandTotal)} | 💳 ${escapeHtml(o.paymentMethod)}${o.mfsTrxId ? ` (TrxID: ${escapeHtml(o.mfsTrxId)}, From: ${escapeHtml(o.mfsSender)})` : ''} | ⏰ ${escapeHtml(o.createdAt)}</p>
-            </div>
-          `).join('');
-        }
-      } else if (currentAdminTab === 'products') {
-        renderAdminProductsEditor();
-      } else if (currentAdminTab === 'tracker') {
-        renderTrackerDashboard();
-      } else if (currentAdminTab === 'settings') {
-        document.getElementById('cfg-tg-token').value = settings.tgToken;
-        document.getElementById('cfg-tg-chatid').value = settings.tgChatId;
-        document.getElementById('cfg-bkash').value = settings.bkashNumber;
-        document.getElementById('cfg-nagad').value = settings.nagadNumber;
-        document.getElementById('cfg-pin').value = settings.adminPin || '2611';
-      }
-    }
-
-    function renderAdminProductsEditor() {
-      const container = document.getElementById('admin-products-editor');
-      const addBtn = document.getElementById('admin-add-product-btn');
-
-      if (draftAdminProducts.length >= MAX_PRODUCTS) {
-        addBtn.disabled = true;
-        addBtn.className = 'px-3 py-2 rounded-lg bg-zinc-800 text-zinc-500 text-xs font-bold cursor-not-allowed';
-        addBtn.textContent = `Max ${MAX_PRODUCTS} Products Reached`;
-      } else {
-        addBtn.disabled = false;
-        addBtn.className = 'px-3 py-2 rounded-lg bg-amber-600 hover:bg-amber-700 text-xs font-bold text-white cursor-pointer';
-        addBtn.textContent = `+ Add Product (${draftAdminProducts.length}/${MAX_PRODUCTS})`;
-      }
-
-      container.innerHTML = draftAdminProducts.map((p, idx) => `
-        <div class="bg-zinc-950 border border-zinc-800 rounded-xl p-3.5 space-y-3">
-          <div class="flex items-center justify-between gap-2">
-            <span class="text-xs font-black text-red-400 uppercase">Product #${idx + 1}</span>
-            ${draftAdminProducts.length > 1 ? `
-              <button type="button" onclick="adminRemoveProductSlot(${idx})" class="text-xs text-red-400 hover:text-red-300 font-bold cursor-pointer">
-                Delete
-              </button>
-            ` : ''}
-          </div>
-
-          <div class="flex flex-col sm:flex-row gap-3 items-start">
-            <div class="w-16 h-16 rounded-xl bg-zinc-900 border border-zinc-800 overflow-hidden shrink-0">
-              ${getProductVisualHTML(p, 'w-full h-full object-cover', 'loading="lazy" decoding="async"')}
-            </div>
-
-            <div class="flex-1 w-full grid grid-cols-1 sm:grid-cols-3 gap-2.5">
-              <div>
-                <label class="block text-[11px] font-bold text-zinc-400 mb-1">Product Name</label>
-                <input type="text" value="${escapeHtml(p.name)}" oninput="updateDraftProduct(${idx}, 'name', this.value)" class="w-full bg-zinc-900 border border-zinc-700 rounded-lg px-2.5 py-1.5 text-xs font-bold text-white" />
-              </div>
-              <div>
-                <label class="block text-[11px] font-bold text-zinc-400 mb-1">Price (৳)</label>
-                <input type="number" value="${Number(p.price)}" oninput="updateDraftProduct(${idx}, 'price', Number(this.value) || 0)" class="w-full bg-zinc-900 border border-zinc-700 rounded-lg px-2.5 py-1.5 text-xs font-bold text-white" />
-              </div>
-              <div>
-                <label class="block text-[11px] font-bold text-zinc-400 mb-1">Badge</label>
-                <input type="text" value="${escapeHtml(p.badge || '')}" oninput="updateDraftProduct(${idx}, 'badge', this.value)" class="w-full bg-zinc-900 border border-zinc-700 rounded-lg px-2.5 py-1.5 text-xs font-bold text-white" />
-              </div>
-
-              <div class="sm:col-span-2">
-                <label class="block text-[11px] font-bold text-zinc-400 mb-1">Image HTTPS URL (অথবা Upload বাটন ব্যবহার করুন)</label>
-                <input type="text" id="admin-img-url-${idx}" value="${escapeHtml(p.imgUrl || '')}" oninput="updateDraftProduct(${idx}, 'imgUrl', this.value)" placeholder="https://..." class="w-full bg-zinc-900 border border-zinc-700 rounded-lg px-2.5 py-1.5 text-xs font-bold text-white" />
-              </div>
-
-              <div class="flex items-end">
-                <label class="w-full text-center px-3 py-1.5 rounded-lg bg-blue-600 hover:bg-blue-700 text-xs font-bold text-white cursor-pointer">
-                  📁 Upload Photo
-                  <input type="file" accept="image/*" class="hidden" onchange="handleProductImageUpload(${idx}, this)" />
-                </label>
-              </div>
-            </div>
-          </div>
-        </div>
-      `).join('');
-    }
-
-    function updateDraftProduct(idx, field, value) {
-      draftAdminProducts[idx][field] = value;
-    }
-
-    function adminAddProductSlot() {
-      if (draftAdminProducts.length >= MAX_PRODUCTS) return;
-      const n = draftAdminProducts.length + 1;
-      draftAdminProducts.push({
-        id: `prod-${Date.now()}`,
-        name: `New ZAYRO Product ${n}`,
-        price: DEFAULT_UNIT_PRICE,
-        oldPrice: 1450,
-        primary: '#dc2626',
-        accent: '#f4f4f5',
-        secondary: '#141417',
-        logoColor: '#ffffff',
-        badge: 'New',
-        imgUrl: '',
-      });
-      renderAdminProductsEditor();
-    }
-
-    function adminRemoveProductSlot(idx) {
-      if (draftAdminProducts.length <= 1) return;
-      draftAdminProducts.splice(idx, 1);
-      renderAdminProductsEditor();
-    }
-
-    function adminResetDefaultProducts() {
-      draftAdminProducts = JSON.parse(JSON.stringify(DEFAULT_PRODUCTS));
-      localStorage.removeItem('zayro_products_v6');
-      renderAdminProductsEditor();
-      renderProductCatalog();
-      renderItems();
-      alert('✅ ডিফল্ট ৫টি প্রোডাক্ট রিসেট করা হয়েছে!');
-    }
-
-    function handleProductImageUpload(idx, inputEl) {
-      const file = inputEl.files && inputEl.files[0];
-      if (!file) return;
-      if (!/^image\/(png|jpeg|jpg|webp|gif)$/i.test(file.type)) {
-        return alert('দয়া করে বৈধ ছবি (JPG, PNG, WEBP) সিলেক্ট করুন।');
-      }
-      const reader = new FileReader();
-      reader.onload = function (ev) {
-        const img = new Image();
-        img.onload = function () {
-          const maxDim = 600;
-          let w = img.width;
-          let h = img.height;
-          if (w > maxDim || h > maxDim) {
-            if (w > h) { h = Math.round((h * maxDim) / w); w = maxDim; }
-            else { w = Math.round((w * maxDim) / h); h = maxDim; }
-          }
-          const canvas = document.createElement('canvas');
-          canvas.width = w;
-          canvas.height = h;
-          canvas.getContext('2d').drawImage(img, 0, 0, w, h);
-          draftAdminProducts[idx].imgUrl = canvas.toDataURL('image/jpeg', 0.75);
-          renderAdminProductsEditor();
-        };
-        img.src = ev.target.result;
-      };
-      reader.readAsDataURL(file);
-    }
-
-    function saveAdminProducts() {
       try {
-        const cleaned = draftAdminProducts.slice(0, MAX_PRODUCTS).map((p, i) => ({
-          ...p,
-          name: String(p.name || `Product ${i + 1}`).trim() || `Product ${i + 1}`,
-          price: Number(p.price) > 0 ? Number(p.price) : DEFAULT_UNIT_PRICE,
-          imgUrl: sanitizeImageUrl(p.imgUrl),
-        }));
-        localStorage.setItem('zayro_products_v6', JSON.stringify(cleaned));
-        renderProductCatalog();
-        renderItems();
-        loadAdminDashboard();
-        alert('✅ প্রোডাক্টগুলো সফলভাবে সেভ ও আপডেট হয়েছে!');
-      } catch (err) {
-        alert('❌ ছবিগুলোর সাইজ বেশি বড় হয়ে গেছে। দয়া করে ছোট ছবি অথবা HTTPS URL ব্যবহার করুন।');
-      }
-    }
-
-    function updateOrderStatus(idx, status) {
-      const orders = getOrders();
-      if (!orders[idx]) return;
-      orders[idx].status = status;
-      localStorage.setItem('zayro_orders', JSON.stringify(orders));
-    }
-
-    function deleteOrder(idx) {
-      const orders = getOrders();
-      orders.splice(idx, 1);
-      localStorage.setItem('zayro_orders', JSON.stringify(orders));
-      loadAdminDashboard();
-    }
-
-    function clearEventLogs() {
-      localStorage.removeItem('zayro_events');
-      selectedInspectedLogIndex = 0;
-      loadAdminDashboard();
-    }
-
-    function saveSettings() {
-      const s = getSettings();
-      const tgTokenEl = document.getElementById('cfg-tg-token');
-      const tgChatEl = document.getElementById('cfg-tg-chatid');
-      const bkashEl = document.getElementById('cfg-bkash');
-      const nagadEl = document.getElementById('cfg-nagad');
-      const pinEl = document.getElementById('cfg-pin');
-      const ga4IdEl = document.getElementById('cfg-ga4-id');
-      const ga4SecretEl = document.getElementById('cfg-ga4-secret');
-      const capiUrlEl = document.getElementById('cfg-capi-url');
-      const capiTestEl = document.getElementById('cfg-capi-test');
-
-      const updated = {
-        tgToken: currentAdminTab === 'settings' ? tgTokenEl.value.trim() : s.tgToken,
-        tgChatId: currentAdminTab === 'settings' ? tgChatEl.value.trim() : s.tgChatId,
-        bkashNumber: currentAdminTab === 'settings' ? bkashEl.value.trim() : s.bkashNumber,
-        nagadNumber: currentAdminTab === 'settings' ? nagadEl.value.trim() : s.nagadNumber,
-        adminPin: currentAdminTab === 'settings' ? (pinEl.value.trim() || '2611') : (s.adminPin || '2611'),
-        ga4MeasurementId: currentAdminTab === 'tracker' ? ga4IdEl.value.trim() : (s.ga4MeasurementId || ''),
-        ga4ApiSecret: currentAdminTab === 'tracker' ? ga4SecretEl.value.trim() : (s.ga4ApiSecret || ''),
-        capiUrl: currentAdminTab === 'tracker' ? capiUrlEl.value.trim() : (s.capiUrl || ''),
-        capiTestCode: currentAdminTab === 'tracker' ? capiTestEl.value.trim() : (s.capiTestCode || ''),
-      };
-      localStorage.setItem('zayro_settings_v4', JSON.stringify(updated));
-      setPaymentMethod(paymentMethod);
-      alert('✅ Settings Saved Successfully!');
-      loadAdminDashboard();
-    }
-
-    async function testTelegramAlert() {
-      saveSettings();
-      const settings = getSettings();
-      if (!settings.tgChatId) {
-        return alert('আগে Chat ID দিন!');
-      }
-      const firstProd = getProducts()[0];
-      await sendTelegramOrderAlert({
-        orderId: 'TEST-9999',
-        name: 'Test Customer',
-        phone: '01700000000',
-        address: 'Mirpur 10, Dhaka',
-        deliveryArea: 'dhaka',
-        paymentMethod: 'bKash',
-        mfsSender: '01700000000',
-        mfsTrxId: 'TESTTRX123',
-        items: [{ name: firstProd.name, size: 'L', price: firstProd.price }],
-        grandTotal: Number(firstProd.price),
-        createdAt: new Date().toLocaleString(),
-      });
-      alert('✅ Test Alert টেলিগ্রামে পাঠানো হয়েছে!');
-    }
-
-    function exportOrdersCSV() {
-      const orders = getOrders();
-      if (!orders.length) return alert('No orders to export.');
-      const header = 'OrderID,Name,Phone,Address,Area,Payment,TrxID,Items,Total,Status,Date\n';
-      const rows = orders.map(o => [
-        csvCell(o.orderId),
-        csvCell(o.name),
-        csvCell(o.phone),
-        csvCell(o.address),
-        csvCell(o.deliveryArea),
-        csvCell(o.paymentMethod),
-        csvCell(o.mfsTrxId || ''),
-        csvCell((o.items || []).map(i => `${i.name || i.color}-${i.size}`).join('; ')),
-        csvCell(o.grandTotal),
-        csvCell(o.status),
-        csvCell(o.createdAt),
-      ].join(',')).join('\n');
-      const blob = new Blob([header + rows], { type: 'text/csv;charset=utf-8;' });
-      const url = URL.createObjectURL(blob);
-      const a = document.createElement('a');
-      a.href = url;
-      a.download = 'zayro_orders.csv';
-      a.click();
-      setTimeout(() => URL.revokeObjectURL(url), 1000);
-    }
-
-    // --- Initial Boot ---
-    renderProductCatalog();
-    renderItems();
-    trackServerAndPixelEvent('PageView', { page: 'ZAYRO 350+ GSM 5-Product Collection Landing' });
-    checkSecretAdminHash();
-
-    window.addEventListener('load', () => {
-      getProducts().forEach((p, idx) => {
-        const safeUrl = sanitizeImageUrl(p.imgUrl);
-        if (idx > 0 && safeUrl) {
-          const im = new Image();
-          im.decoding = 'async';
-          im.src = safeUrl;
+        if (TELEGRAM_BOT_TOKEN !== "YOUR_TELEGRAM_BOT_TOKEN") {
+          await fetch(`https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendMessage`, {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ chat_id: TELEGRAM_CHAT_ID, text })
+          });
         }
-      });
+        msg.textContent = `Order Confirmed! Your Order ID is ${order.id}. We will call you shortly, Sir.`;
+        msg.className = "status-msg ok";
+        e.target.reset();
+        updateTotals();
+      } catch (err) {
+        msg.textContent = "Network issue. Please try again.";
+        msg.className = "status-msg err";
+      } finally {
+        btn.disabled = false;
+        btn.textContent = "Order Now";
+      }
+    });
+
+    // Hidden Admin Trigger (Tap ZAYRO logo 5 times)
+    let logoClicks = 0;
+    document.getElementById("brandLogo").addEventListener("click", () => {
+      logoClicks++;
+      if (logoClicks >= 5) {
+        logoClicks = 0;
+        const pin = prompt("Enter Admin PIN:");
+        if (pin === ADMIN_PIN) {
+          const orders = JSON.parse(localStorage.getItem("zayro_orders") || "[]");
+          const list = document.getElementById("adminList");
+          list.innerHTML = orders.length
+            ? orders.map(o => `<div class="order-item"><b>${o.id}</b> — ${o.name} (${o.phone})<br>${o.color} | ${o.size} | Qty: ${o.qty} | ৳${o.total}<br>${o.address}</div>`).join("")
+            : "<p style='color:#9ca3af;'>No orders yet.</p>";
+          document.getElementById("adminModal").style.display = "block";
+        }
+      }
     });
   </script>
 </body>
